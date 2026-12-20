@@ -1,0 +1,1045 @@
+{
+  "metadata": {
+    "note": "DR-01 R-01〜R-14 + DR-03変換ルール統合。感覚的希望→専門設計。ai_verified:false",
+    "ai_verified": false
+  },
+  "rules": [
+    {
+      "id": "DR01-R-01",
+      "wish_ja": "ゆったり揺れる曲",
+      "methods": [
+        {
+          "description": "6/8・12/8複合拍子",
+          "related_item_ids": [
+            "B-03"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "遅いBPM+スウィング",
+          "related_item_ids": [
+            "B-07"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "アルペジオ伴奏+レガート",
+          "related_item_ids": [
+            "E-09",
+            "F-03"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "長い残響",
+          "related_item_ids": [
+            "G-03"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "①は船の揺れ、②は大人の跳ね、③は夢幻、④は空間的。組み合わせ可",
+      "prompt_candidates_en": [
+        "6/8 lilting, arpeggiated piano, hall reverb"
+      ],
+      "related_item_ids": [
+        "B-03",
+        "B-07",
+        "E-09",
+        "F-03",
+        "G-03"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-02",
+      "wish_ja": "徐々に盛り上がる曲",
+      "methods": [
+        {
+          "description": "レイヤリング",
+          "related_item_ids": [
+            "E-06"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "クレッシェンド",
+          "related_item_ids": [
+            "F-02"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "音域上昇[C-03/C-05]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "和声緊張の遅延解決",
+          "related_item_ids": [
+            "A-16"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "リズム細分化・加速",
+          "related_item_ids": [
+            "B-11"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "①が最も分かりやすい。全部同時は飽和。直前の静寂（ブレイク）で山が立つ",
+      "prompt_candidates_en": [
+        "additive layers, gradual crescendo, rising melody"
+      ],
+      "related_item_ids": [
+        "A-16",
+        "B-11",
+        "E-06",
+        "F-02"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-03",
+      "wish_ja": "複数の楽器が会話するような曲",
+      "methods": [
+        {
+          "description": "コール＆レスポンス",
+          "related_item_ids": [
+            "C-10"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "対旋律",
+          "related_item_ids": [
+            "C-08"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "模倣・カノン",
+          "related_item_ids": [
+            "C-06"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "音色対比の交代",
+          "related_item_ids": [
+            "E-08"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "①は順番に話す、②は同時に絡む、③は真似し合う。主役の交代を明示",
+      "prompt_candidates_en": [
+        "call and response, countermelody in gaps"
+      ],
+      "related_item_ids": [
+        "C-06",
+        "C-08",
+        "C-10",
+        "E-08"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-04",
+      "wish_ja": "静かだが緊張感を維持",
+      "methods": [
+        {
+          "description": "ペダル/ドローン+不協和[A-18/A-15]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "半終止で止める",
+          "related_item_ids": [
+            "A-11"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "疎らな密度+オスティナート",
+          "related_item_ids": [
+            "E-07"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "低音域+弱音",
+          "related_item_ids": [
+            "F-01"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "解決を遅らせる",
+          "related_item_ids": [
+            "A-16"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "音量でなく和声・反復で緊張を作る。ホラー/サスペンス劇伴の定石（経験則）",
+      "prompt_candidates_en": [
+        "quiet tension, pedal drone, unresolved harmony"
+      ],
+      "related_item_ids": [
+        "A-11",
+        "A-16",
+        "E-07",
+        "F-01"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-05",
+      "wish_ja": "同じ旋律を繰り返しながら変化",
+      "methods": [
+        {
+          "description": "主題と変奏",
+          "related_item_ids": [
+            "D-05"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "音色/編成替え",
+          "related_item_ids": [
+            "E-08"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "調・旋法替え",
+          "related_item_ids": [
+            "C-11"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "リズム変奏・拡大縮小",
+          "related_item_ids": [
+            "C-07"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "伴奏型替え",
+          "related_item_ids": [
+            "E-09"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "何を固定し何を変えるか1つ決める。ゲーム/劇伴の主題展開",
+      "prompt_candidates_en": [
+        "same theme, varied orchestration each repeat"
+      ],
+      "related_item_ids": [
+        "C-07",
+        "C-11",
+        "D-05",
+        "E-08",
+        "E-09"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-06",
+      "wish_ja": "明るく元気",
+      "methods": [
+        {
+          "description": "長調",
+          "related_item_ids": [
+            "A-01"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "速めBPM+バックビート",
+          "related_item_ids": [
+            "B-06"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "高音域・跳躍[C-05/C-04]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "明るい音色・スタッカート",
+          "related_item_ids": [
+            "F-03"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "長調だけでは元気にならない。リズムと音色が支配的になりやすい",
+      "prompt_candidates_en": [
+        "major key, upbeat backbeat, bright staccato"
+      ],
+      "related_item_ids": [
+        "A-01",
+        "B-06",
+        "F-03"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-07",
+      "wish_ja": "切ない・泣ける",
+      "methods": [
+        {
+          "description": "短調/借用和音[A-02/A-13]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "掛留・非和声音",
+          "related_item_ids": [
+            "A-17"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "下行旋律",
+          "related_item_ids": [
+            "C-03"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "疎らな編成+残響[E-02/G-03]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "偽終止",
+          "related_item_ids": [
+            "A-11"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "「悲しい」より「期待が裏切られる/届かない」設計が切なさに近い（経験則）",
+      "prompt_candidates_en": [
+        "borrowed chords, suspensions, sparse piano, reverb"
+      ],
+      "related_item_ids": [
+        "A-11",
+        "A-17",
+        "C-03"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-08",
+      "wish_ja": "壮大・映画みたい",
+      "methods": [
+        {
+          "description": "広い音域配置",
+          "related_item_ids": [
+            "E-03"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ユニゾン重ね",
+          "related_item_ids": [
+            "E-04"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ホール残響",
+          "related_item_ids": [
+            "G-03"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "緩やかな和声リズム+主題提示",
+          "related_item_ids": [
+            "D-10"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "金管+合唱等の編成",
+          "related_item_ids": [
+            "E-08"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "音量より「広さ」と「主題の明快さ」。常時最大は壮大にならない",
+      "prompt_candidates_en": [
+        "cinematic orchestra, wide spacing, hall reverb"
+      ],
+      "related_item_ids": [
+        "D-10",
+        "E-03",
+        "E-04",
+        "E-08",
+        "G-03"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-09",
+      "wish_ja": "踊れる・身体が動く",
+      "methods": [
+        {
+          "description": "4つ打ち/バックビート[B-10/B-06]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "シンコペーション",
+          "related_item_ids": [
+            "B-05"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ベースとドラムの噛み合い",
+          "related_item_ids": [
+            "E-01"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "反復ループ",
+          "related_item_ids": [
+            "D-12"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "旋律より低音と打楽器の関係。複雑な変拍子とは相性が悪い場合",
+      "prompt_candidates_en": [
+        "four-on-the-floor, syncopated bassline"
+      ],
+      "related_item_ids": [
+        "B-05",
+        "D-12",
+        "E-01"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-10",
+      "wish_ja": "懐かしい・ノスタルジック",
+      "methods": [
+        {
+          "description": "借用和音・♭VII等",
+          "related_item_ids": [
+            "A-13"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ローファイ/テープ質感",
+          "related_item_ids": [
+            "G-10"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "五音音階",
+          "related_item_ids": [
+            "A-06"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "古い制作様式（スプリングリバーブ等）",
+          "related_item_ids": [
+            "G-03"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "和声の懐かしさと音質の懐かしさは別物。どちらか選ぶ",
+      "prompt_candidates_en": [
+        "nostalgic borrowed chords, lo-fi tape"
+      ],
+      "related_item_ids": [
+        "A-06",
+        "A-13",
+        "G-03",
+        "G-10"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-11",
+      "wish_ja": "不思議・浮遊感",
+      "methods": [
+        {
+          "description": "リディアン旋法",
+          "related_item_ids": [
+            "A-05"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "全音/浮遊する和声（解決回避）",
+          "related_item_ids": [
+            "A-16"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "長い残響+ディレイ[G-03/G-04]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ドローン",
+          "related_item_ids": [
+            "A-18"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "「帰る場所がない」ことが浮遊感。ドリームポップ/アンビエント",
+      "prompt_candidates_en": [
+        "Lydian mode, floating harmony, long reverb"
+      ],
+      "related_item_ids": [
+        "A-05",
+        "A-16",
+        "A-18"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-12",
+      "wish_ja": "和風にしたい",
+      "methods": [
+        {
+          "description": "ヨナ抜き/都節等の音階",
+          "related_item_ids": [
+            "A-07"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "箏・尺八・三味線等の音色と奏法",
+          "related_item_ids": [
+            "F-07"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "間・疎らな密度",
+          "related_item_ids": [
+            "E-02"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "打楽器（太鼓等）の型",
+          "related_item_ids": [
+            "B-10"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "音階だけでは「なんちゃって和風」になりやすい。音色・間・奏法のセットで。伝統文化のステレオタイプ化に注意",
+      "prompt_candidates_en": [
+        "yonanuki scale, koto, shakuhachi, sparse"
+      ],
+      "related_item_ids": [
+        "A-07",
+        "B-10",
+        "E-02",
+        "F-07"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-13",
+      "wish_ja": "ずっと聞いていられるBGM/ループ",
+      "methods": [
+        {
+          "description": "終止を弱める",
+          "related_item_ids": [
+            "A-11"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "密度を中程度に保つ",
+          "related_item_ids": [
+            "E-02"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "レイヤー足し引き",
+          "related_item_ids": [
+            "D-11"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "旋律の主張を抑える",
+          "related_item_ids": [
+            "C-01"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "作業用/ゲーム用は「目立たなさ」が価値。サビ的山は邪魔になる場合",
+      "prompt_candidates_en": [
+        "seamless loop, unobtrusive, gentle layers"
+      ],
+      "related_item_ids": [
+        "A-11",
+        "C-01",
+        "D-11",
+        "E-02"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR01-R-14",
+      "wish_ja": "一気に爆発するサビ",
+      "methods": [
+        {
+          "description": "直前のブレイク/静寂",
+          "related_item_ids": [
+            "D-09"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "密度・音域・ユニゾンの同時拡大[E-04/E-06]",
+          "related_item_ids": [],
+          "prompt_candidates": []
+        },
+        {
+          "description": "転調",
+          "related_item_ids": [
+            "A-12"
+          ],
+          "prompt_candidates": []
+        },
+        {
+          "description": "ドロップ型の低音投入",
+          "related_item_ids": [
+            "G-05"
+          ],
+          "prompt_candidates": []
+        }
+      ],
+      "differences_and_selection": "爆発は「差」で作る。サビ単体の音量ではない",
+      "prompt_candidates_en": [
+        "quiet break then explosive chorus, full band"
+      ],
+      "related_item_ids": [
+        "A-12",
+        "D-09",
+        "G-05"
+      ],
+      "source_dr": "DR-01",
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-01",
+      "wish_ja": "感情3軸化",
+      "methods": [
+        "感覚語→valence/arousal/tension各-2〜+2へ分解し、BPM・密度・不協和へ配分"
+      ],
+      "differences_and_selection": "SRC-03,19 実証/提案",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-03",
+        "SRC-19"
+      ],
+      "evidence_type": [
+        "実証",
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-02",
+      "wish_ja": "表現/喚起分離",
+      "methods": [
+        "「曲の印象」と「聴後気分」を別フィールド化、負感情では特に確認"
+      ],
+      "differences_and_selection": "SRC-05 実証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-05"
+      ],
+      "evidence_type": [
+        "実証"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-03",
+      "wish_ja": "複数案提示",
+      "methods": [
+        "1感情につき最低3案（例:切ない=PRE-001/002/003）を提示し選択させる"
+      ],
+      "differences_and_selection": "設計提案、絶対対応回避",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-04",
+      "wish_ja": "テンポ優先調整",
+      "methods": [
+        "覚醒度変更はまずBPM/音密度、明暗変更は調性/音高/音色で調整"
+      ],
+      "differences_and_selection": "SRC-02,03 実証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-02",
+        "SRC-03"
+      ],
+      "evidence_type": [
+        "実証"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-05",
+      "wish_ja": "調性は確率的",
+      "methods": [
+        "長調=明、短調=暗を初期値とし、文化・親近性・他要素で上書き可能に"
+      ],
+      "differences_and_selection": "SRC-15 実証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-15"
+      ],
+      "evidence_type": [
+        "実証"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-06",
+      "wish_ja": "旋法は慣習ラベル",
+      "methods": [
+        "Lydian/Dorian/Phrygian等は「慣習的連想」と明記して提示"
+      ],
+      "differences_and_selection": "SRC-26 慣習",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-26"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-07",
+      "wish_ja": "混合感情の層分け",
+      "methods": [
+        "主感情=旋律/音色、副感情=低音/和声/空間など層に分担（EMO-028〜030）"
+      ],
+      "differences_and_selection": "提案",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-08",
+      "wish_ja": "期待設計",
+      "methods": [
+        "反復で予測形成→遅延/裏切り→解決を構成（Intro-Build-Climax-Release等）"
+      ],
+      "differences_and_selection": "SRC-16 理論",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-16"
+      ],
+      "evidence_type": [
+        "理論"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-09",
+      "wish_ja": "場面機能優先",
+      "methods": [
+        "SCN選択時は感情より機能（ループ可否、台詞邪魔、継ぎ目）を優先"
+      ],
+      "differences_and_selection": "SRC-18,20,22 慣習",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-18",
+        "SRC-20",
+        "SRC-22"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-10",
+      "wish_ja": "ライトモティーフ管理",
+      "methods": [
+        "CHR/SCN動機は音程型・リズム型・音色型のいずれかで定義し変奏規則を持つ"
+      ],
+      "differences_and_selection": "SRC-17 慣習",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-17"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-11",
+      "wish_ja": "キャラクター非固定化",
+      "methods": [
+        "性別/文化属性→楽器の直接変換禁止。行動・状態・関係性パラメータ経由"
+      ],
+      "differences_and_selection": "倫理設計提案",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-12",
+      "wish_ja": "世界観具体化",
+      "methods": [
+        "「東洋風」等の曖昧語は具体文化・時代・楽器・旋法へ質問で分解"
+      ],
+      "differences_and_selection": "SRC-29",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-29"
+      ],
+      "evidence_type": [],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-13",
+      "wish_ja": "郷愁の個人化",
+      "methods": [
+        "音響特徴だけでなく「思い出す時代/音色/形式」を質問、保証表現禁止"
+      ],
+      "differences_and_selection": "SRC-12 実証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-12"
+      ],
+      "evidence_type": [
+        "実証"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-14",
+      "wish_ja": "不協和量制御",
+      "methods": [
+        "緊張/畏怖は不協和を段階化、過剰時は快・力感低下を警告"
+      ],
+      "differences_and_selection": "SRC-10,23 実証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-10",
+        "SRC-23"
+      ],
+      "evidence_type": [
+        "実証"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-15",
+      "wish_ja": "音色・空間指定",
+      "methods": [
+        "主旋律/対旋律/伴奏/低音/打楽器/残響距離を分けて指定"
+      ],
+      "differences_and_selection": "SRC-06,07 実証/慣習",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-06",
+        "SRC-07"
+      ],
+      "evidence_type": [
+        "実証",
+        "慣習"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-16",
+      "wish_ja": "声の扱い",
+      "methods": [
+        "歌声/合唱は有無・距離・言葉有無（母音/詠唱風）を分離、実在宗教詠唱模倣回避"
+      ],
+      "differences_and_selection": "提案",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-17",
+      "wish_ja": "構成テンプレート",
+      "methods": [
+        "用途別に提示: 歌もの Verse-Chorus、劇伴提示-展開-解決、ループ循環、段階激化"
+      ],
+      "differences_and_selection": "SRC-17,18,30 慣習/提案",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-17",
+        "SRC-18",
+        "SRC-30"
+      ],
+      "evidence_type": [
+        "慣習",
+        "提案"
+      ],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-18",
+      "wish_ja": "プロンプト順序",
+      "methods": [
+        "ジャンル→BPM/拍子→調性/旋法→感情→主楽器→伴奏/打楽器→構成→音響→除外要素。日英分離"
+      ],
+      "differences_and_selection": "SRC-30 二次情報、ai_verified:false",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-30"
+      ],
+      "evidence_type": [],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-19",
+      "wish_ja": "除外指定",
+      "methods": [
+        "不要楽器/声/過剰要素をnegative/exclude候補として分離提示"
+      ],
+      "differences_and_selection": "SRC-30、未検証",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [
+        "SRC-30"
+      ],
+      "evidence_type": [],
+      "ai_verified": false
+    },
+    {
+      "id": "DR03-R-20",
+      "wish_ja": "検証ループ",
+      "methods": [
+        "生成後は印象/気分/場面適合を評価し、1要素ずつ変更して再生成する手順を提示"
+      ],
+      "differences_and_selection": "設計提案、実証実験要",
+      "prompt_candidates_en": [],
+      "related_item_ids": [],
+      "category_refs": [],
+      "source_dr": "DR-03",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "ai_verified": false
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "checked_at": "2026-12-20T07:12:25.417Z",
+ "result": "PASS",
+ "stats": {
+  "schema_valid": true,
+  "item_count": 499,
+  "counts_by_type": {
+   "theory": 83,
+   "instrument": 96,
+   "genre": 72,
+   "technique": 48,
+   "ensemble": 36,
+   "non_western_theory": 30,
+   "emotion": 30,
+   "scene": 32,
+   "character": 20,
+   "world": 28,
+   "preset": 24
+  },
+  "dup_knowledge": 0,
+  "dup_rules": 0,
+  "dup_presets": 0,
+  "dup_sources": 0,
+  "dup_suno_knowledge": 0,
+  "dup_templates": 0,
+  "dup_conflict_rules": 0,
+  "dup_test_cases": 0,
+  "not_in_taxonomy": 0,
+  "broken_references": 0,
+  "sources": 94,
+  "source_methods": {
+   "search_index_only": 48,
+   "page_body_opened": 12,
+   "unconfirmed_method": 30,
+   "official_page_live_verified": 4
+  },
+  "items_without_source": 63,
+  "unprefixed_source_refs": 91,
+  "audio_status": {
+   "real": 21,
+   "approx": 4,
+   "synth": 4,
+   "none": 67
+  },
+  "missing": {
+   "definition": 282,
+   "uses": 247,
+   "source_ids": 63,
+   "plain": 0
+  },
+  "plain_source": {
+   "existing": 418,
+   "newly_written_paraphrase_from_existing_definition_or_features": 81
+  },
+  "ai_verified_false": 499,
+  "relations": 1292
+ },
+ "errors": [],
+ "warnings": [
+  {
+   "code": "SERVICE_COMPARISON_COPY",
+   "msg": "Stable Audio の comparison 欄が Udio と完全に同一（転記ミスの可能性）。アプリでは Stable Audio の比較表を表示せず spec_items のみ使用",
+   "detail": {
+    "service": "Stable Audio"
+   }
+  },
+  {
+   "code": "EVIDENCE_LABEL",
+   "msg": "Suno（最優先）「文字数」は evidence_type=公式 だが本文に第三者情報を含む。アプリでは項目ラベルより本文中の【公式】【第三者】区分を優先して表示",
+   "detail": "文字数: 公式未公表。第三者実測 Styles 1,000 / Exclude 1,000 / Lyrics 5,000字（2026-09実測）【第三者 S05"
+  },
+  {
+   "code": "EVIDENCE_LABEL",
+   "msg": "Suno（最優先）「言語」は evidence_type=公式 だが本文に第三者情報を含む。アプリでは項目ラベルより本文中の【公式】【第三者】区分を優先して表示",
+   "detail": "言語: UI多言語、日本語歌詞・指示の利用報告多数【第三者 S09】。公式はv6.1の多言語発音改善を主張【S03】。対応言語リストの公式確認は未了【未確認】。"
+  },
+  {
+   "code": "EVIDENCE_LABEL",
+   "msg": "Eleven Music「見出しなし」は evidence_type=公式 だが本文に第三者情報を含む。アプリでは項目ラベルより本文中の【公式】【第三者】区分を優先して表示",
+   "detail": "prompt上限4,100字、force_instrumental等は第三者【S22】。BPM・調性はstylesに \"120 BPM\" \"C major\" の"
+  },
+  {
+   "code": "TECHNIQUE_DOUJOU",
+   "msg": "techniques に「同上」表記 3 件（原文のまま保持し、表示時に注記）",
+   "detail": [
+    "INS-002",
+    "INS-003",
+    "INS-041"
+   ]
+  },
+  {
+   "code": "AUDITION_TABLE",
+   "msg": "audition_data.md の楽器別表は全96楽器の試聴方法を「VSCO2 CE切り出し」としているが、VSCO 2 CE に収録のない楽器（箏・尺八など）が多い。実装ではリポジトリ実在ファイルで確認した楽器のみ実音源とし、他は近似・合成・未対応と区別"
+  }
+ ],
+ "infos": [
+  {
+   "code": "SOURCE_PREFIX",
+   "msg": "接頭辞なし出典ID 91 件（初心者ルールはDR-03、サービス仕様はDR-04として解決）",
+   "detail": [
+    "DR03-R-01:SRC-03→DR-03-SRC-03",
+    "DR03-R-01:SRC-19→DR-03-SRC-19",
+    "DR03-R-02:SRC-05→DR-03-SRC-05",
+    "DR03-R-04:SRC-02→DR-03-SRC-02",
+    "DR03-R-04:SRC-03→DR-03-SRC-03",
+    "DR03-R-05:SRC-15→DR-03-SRC-15",
+    "DR03-R-06:SRC-26→DR-03-SRC-26",
+    "DR03-R-08:SRC-16→DR-03-SRC-16",
+    "DR03-R-09:SRC-18→DR-03-SRC-18",
+    "DR03-R-09:SRC-20→DR-03-SRC-20",
+    "DR03-R-09:SRC-22→DR-03-SRC-22",
+    "DR03-R-10:SRC-17→DR-03-SRC-17",
+    "DR03-R-12:SRC-29→DR-03-SRC-29",
+    "DR03-R-13:SRC-12→DR-03-SRC-12",
+    "DR03-R-14:SRC-10→DR-03-SRC-10",
+    "DR03-R-14:SRC-23→DR-03-SRC-23",
+    "DR03-R-15:SRC-06→DR-03-SRC-06",
+    "DR03-R-15:SRC-07→DR-03-SRC-07",
+    "DR03-R-17:SRC-17→DR-03-SRC-17",
+    "DR03-R-17:SRC-18→DR-03-SRC-18"
+   ]
+  },
+  {
+   "code": "PROMPT_EN_TYPE",
+   "msg": "prompt_en の型が種別により文字列/配列で混在。アプリは prompt_en_list を正とする",
+   "detail": [
+    "theory:array",
+    "instrument:string",
+    "genre:string",
+    "technique:string",
+    "ensemble:string",
+    "non_western_theory:string",
+    "emotion:string",
+    "scene:string",
+    "character:string",
+    "world:string",
+    "preset:string"
+   ]
+  }
+ ]
+}

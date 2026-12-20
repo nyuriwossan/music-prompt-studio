@@ -1,0 +1,460 @@
+{
+ "note": "試聴区分: real=実音源（実楽器の録音）, approx=近似音源（合成で似せたイメージ音。実楽器の録音ではない）, synth=合成音源（シンセ系楽器を合成で再現）, none=試聴未対応。別の楽器の録音を本物として再生しない。",
+ "source": {
+  "name": "VS Chamber Orchestra: Community Edition (VSCO 2 CE)",
+  "license": "CC0 1.0 Universal",
+  "repository": "https://github.com/sgossner/VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "officialPage": "https://versilian-studios.com/vsco-community/",
+  "credit": "Recorded by Sam Gossner & Simon Dalzell (Organ / Upright Piano: Simon Dalzell of Ivy Audio). Versilian Studios."
+ },
+ "instruments": {
+  "INS-001": {
+   "status": "real",
+   "sample": "INS-001",
+   "label": "ソロ・ヴァイオリン録音（VSCO 2 CE）",
+   "baseMidi": 67
+  },
+  "INS-002": {
+   "status": "real",
+   "sample": "INS-002",
+   "label": "ヴィオラ・セクション録音（VSCO 2 CE。独奏ではなく合奏の音）",
+   "baseMidi": 60
+  },
+  "INS-003": {
+   "status": "real",
+   "sample": "INS-003",
+   "label": "チェロ・セクション録音（VSCO 2 CE。独奏ではなく合奏の音）",
+   "baseMidi": 48
+  },
+  "INS-004": {
+   "status": "real",
+   "sample": "INS-004",
+   "label": "ソロ・コントラバス録音（VSCO 2 CE）",
+   "baseMidi": 36
+  },
+  "INS-005": {
+   "status": "real",
+   "sample": "INS-005",
+   "label": "ハープ録音（VSCO 2 CE）",
+   "baseMidi": 60
+  },
+  "INS-036": {
+   "status": "real",
+   "sample": "INS-036",
+   "label": "フルート録音（VSCO 2 CE）",
+   "baseMidi": 72
+  },
+  "INS-037": {
+   "status": "real",
+   "sample": "INS-037",
+   "label": "ピッコロ録音（VSCO 2 CE）",
+   "baseMidi": 79
+  },
+  "INS-038": {
+   "status": "real",
+   "sample": "INS-038",
+   "label": "オーボエ録音（VSCO 2 CE）",
+   "baseMidi": 67
+  },
+  "INS-040": {
+   "status": "real",
+   "sample": "INS-040",
+   "label": "クラリネット録音（VSCO 2 CE）",
+   "baseMidi": 60
+  },
+  "INS-042": {
+   "status": "real",
+   "sample": "INS-042",
+   "label": "ファゴット録音（VSCO 2 CE）",
+   "baseMidi": 48
+  },
+  "INS-060": {
+   "status": "real",
+   "sample": "INS-060",
+   "label": "トランペット録音（VSCO 2 CE）",
+   "baseMidi": 65
+  },
+  "INS-062": {
+   "status": "real",
+   "sample": "INS-062",
+   "label": "ホルン録音（VSCO 2 CE。収録音が少ないため中低音域で再生）",
+   "baseMidi": 53
+  },
+  "INS-063": {
+   "status": "real",
+   "sample": "INS-063",
+   "label": "トロンボーン録音（VSCO 2 CE）",
+   "baseMidi": 48
+  },
+  "INS-065": {
+   "status": "real",
+   "sample": "INS-065",
+   "label": "チューバ録音（VSCO 2 CE）",
+   "baseMidi": 36
+  },
+  "INS-066": {
+   "status": "real",
+   "sample": "INS-066",
+   "label": "ティンパニ録音（VSCO 2 CE）",
+   "baseMidi": 46,
+   "percussive": true
+  },
+  "INS-068": {
+   "status": "real",
+   "sample": "INS-068",
+   "label": "グロッケンシュピール録音（VSCO 2 CE）",
+   "baseMidi": 84
+  },
+  "INS-069": {
+   "status": "real",
+   "sample": "INS-069",
+   "label": "マリンバ録音（VSCO 2 CE）",
+   "baseMidi": 60
+  },
+  "INS-071": {
+   "status": "real",
+   "sample": "INS-071",
+   "label": "チューブラーベル録音（VSCO 2 CE）",
+   "baseMidi": 65
+  },
+  "INS-075": {
+   "status": "real",
+   "sample": "perc",
+   "label": "コンガ録音（VSCO 2 CE の打楽器）",
+   "rhythmKit": [
+    "conga_open",
+    "conga_tap",
+    "quinto",
+    "tumba"
+   ],
+   "percussive": true
+  },
+  "INS-083": {
+   "status": "real",
+   "sample": "INS-083",
+   "label": "アップライトピアノ録音（VSCO 2 CE。グランドピアノではない）",
+   "baseMidi": 60
+  },
+  "INS-085": {
+   "status": "real",
+   "sample": "INS-085",
+   "label": "オルガン録音（VSCO 2 CE。送風機 Rode_Blower の同梱からパイプオルガンと判断）",
+   "baseMidi": 60
+  },
+  "INS-067": {
+   "status": "approx",
+   "synth": "drumkit",
+   "label": "合成によるドラムのイメージ音（実際のドラムセット録音ではありません）",
+   "percussive": true
+  },
+  "INS-089": {
+   "status": "approx",
+   "synth": "epiano",
+   "label": "FM合成によるエレクトリックピアノ風のイメージ音（実機録音ではありません）",
+   "baseMidi": 60
+  },
+  "INS-090": {
+   "status": "approx",
+   "synth": "organ",
+   "label": "加算合成によるハモンドオルガン風のイメージ音（実機録音ではありません）",
+   "baseMidi": 60
+  },
+  "INS-095": {
+   "status": "approx",
+   "synth": "theremin",
+   "label": "正弦波合成によるテルミン風のイメージ音（実機録音ではありません）",
+   "baseMidi": 72
+  },
+  "INS-091": {
+   "status": "synth",
+   "synth": "analog",
+   "label": "合成音源（ノコギリ波＋フィルターによるアナログシンセ風）",
+   "baseMidi": 60
+  },
+  "INS-092": {
+   "status": "synth",
+   "synth": "fm",
+   "label": "合成音源（FM合成）",
+   "baseMidi": 60
+  },
+  "INS-093": {
+   "status": "synth",
+   "synth": "pad",
+   "label": "合成音源（ゆっくり立ち上がるパッド）",
+   "baseMidi": 60
+  },
+  "INS-094": {
+   "status": "synth",
+   "synth": "drummachine",
+   "label": "合成音源（電子ドラム）",
+   "percussive": true
+  }
+ },
+ "samples": {
+  "INS-001": {
+   "notes": {
+    "55": "audio/vsco/INS-001/55.mp3",
+    "60": "audio/vsco/INS-001/60.mp3",
+    "64": "audio/vsco/INS-001/64.mp3",
+    "69": "audio/vsco/INS-001/69.mp3",
+    "76": "audio/vsco/INS-001/76.mp3",
+    "81": "audio/vsco/INS-001/81.mp3"
+   },
+   "sfz": "SViolinVib.sfz"
+  },
+  "INS-001_spic": {
+   "notes": {
+    "55": "audio/vsco/INS-001_spic/55.mp3",
+    "60": "audio/vsco/INS-001_spic/60.mp3",
+    "64": "audio/vsco/INS-001_spic/64.mp3",
+    "69": "audio/vsco/INS-001_spic/69.mp3",
+    "76": "audio/vsco/INS-001_spic/76.mp3",
+    "81": "audio/vsco/INS-001_spic/81.mp3"
+   },
+   "sfz": "SViolinSpic.sfz"
+  },
+  "INS-001_pizz": {
+   "notes": {
+    "55": "audio/vsco/INS-001_pizz/55.mp3",
+    "60": "audio/vsco/INS-001_pizz/60.mp3",
+    "64": "audio/vsco/INS-001_pizz/64.mp3",
+    "69": "audio/vsco/INS-001_pizz/69.mp3",
+    "76": "audio/vsco/INS-001_pizz/76.mp3",
+    "81": "audio/vsco/INS-001_pizz/81.mp3"
+   },
+   "sfz": "SViolinPizz.sfz"
+  },
+  "INS-001_trem": {
+   "notes": {
+    "55": "audio/vsco/INS-001_trem/55.mp3",
+    "60": "audio/vsco/INS-001_trem/60.mp3",
+    "64": "audio/vsco/INS-001_trem/64.mp3",
+    "69": "audio/vsco/INS-001_trem/69.mp3",
+    "76": "audio/vsco/INS-001_trem/76.mp3",
+    "81": "audio/vsco/INS-001_trem/81.mp3"
+   },
+   "sfz": "SViolinTrem.sfz"
+  },
+  "INS-002": {
+   "notes": {
+    "48": "audio/vsco/INS-002/48.mp3",
+    "52": "audio/vsco/INS-002/52.mp3",
+    "59": "audio/vsco/INS-002/59.mp3",
+    "65": "audio/vsco/INS-002/65.mp3",
+    "69": "audio/vsco/INS-002/69.mp3"
+   },
+   "sfz": "ViolaEnsSusVib.sfz"
+  },
+  "INS-003": {
+   "notes": {
+    "40": "audio/vsco/INS-003/40.mp3",
+    "47": "audio/vsco/INS-003/47.mp3",
+    "53": "audio/vsco/INS-003/53.mp3",
+    "57": "audio/vsco/INS-003/57.mp3",
+    "64": "audio/vsco/INS-003/64.mp3"
+   },
+   "sfz": "CelloEnsSusVib.sfz"
+  },
+  "INS-004": {
+   "notes": {
+    "30": "audio/vsco/INS-004/30.mp3",
+    "34": "audio/vsco/INS-004/34.mp3",
+    "38": "audio/vsco/INS-004/38.mp3",
+    "42": "audio/vsco/INS-004/42.mp3",
+    "49": "audio/vsco/INS-004/49.mp3"
+   },
+   "sfz": "ContrabassSusVB.sfz"
+  },
+  "INS-005": {
+   "notes": {
+    "45": "audio/vsco/INS-005/45.mp3",
+    "52": "audio/vsco/INS-005/52.mp3",
+    "59": "audio/vsco/INS-005/59.mp3",
+    "65": "audio/vsco/INS-005/65.mp3",
+    "69": "audio/vsco/INS-005/69.mp3",
+    "76": "audio/vsco/INS-005/76.mp3",
+    "83": "audio/vsco/INS-005/83.mp3"
+   },
+   "sfz": "Harp.sfz"
+  },
+  "INS-036": {
+   "notes": {
+    "60": "audio/vsco/INS-036/60.mp3",
+    "64": "audio/vsco/INS-036/64.mp3",
+    "69": "audio/vsco/INS-036/69.mp3",
+    "76": "audio/vsco/INS-036/76.mp3",
+    "81": "audio/vsco/INS-036/81.mp3",
+    "88": "audio/vsco/INS-036/88.mp3"
+   },
+   "sfz": "FluteSusVib.sfz"
+  },
+  "INS-037": {
+   "notes": {
+    "67": "audio/vsco/INS-037/67.mp3",
+    "72": "audio/vsco/INS-037/72.mp3",
+    "79": "audio/vsco/INS-037/79.mp3",
+    "84": "audio/vsco/INS-037/84.mp3",
+    "91": "audio/vsco/INS-037/91.mp3"
+   },
+   "sfz": "PiccoloSus.sfz"
+  },
+  "INS-038": {
+   "notes": {
+    "58": "audio/vsco/INS-038/58.mp3",
+    "62": "audio/vsco/INS-038/62.mp3",
+    "70": "audio/vsco/INS-038/70.mp3",
+    "74": "audio/vsco/INS-038/74.mp3",
+    "82": "audio/vsco/INS-038/82.mp3",
+    "86": "audio/vsco/INS-038/86.mp3"
+   },
+   "sfz": "OboeSusVib.sfz"
+  },
+  "INS-040": {
+   "notes": {
+    "53": "audio/vsco/INS-040/53.mp3",
+    "58": "audio/vsco/INS-040/58.mp3",
+    "62": "audio/vsco/INS-040/62.mp3",
+    "70": "audio/vsco/INS-040/70.mp3",
+    "74": "audio/vsco/INS-040/74.mp3"
+   },
+   "sfz": "ClarinetSus.sfz"
+  },
+  "INS-042": {
+   "notes": {
+    "37": "audio/vsco/INS-042/37.mp3",
+    "41": "audio/vsco/INS-042/41.mp3",
+    "45": "audio/vsco/INS-042/45.mp3",
+    "55": "audio/vsco/INS-042/55.mp3",
+    "60": "audio/vsco/INS-042/60.mp3"
+   },
+   "sfz": "BassoonSus.sfz"
+  },
+  "INS-060": {
+   "notes": {
+    "57": "audio/vsco/INS-060/57.mp3",
+    "63": "audio/vsco/INS-060/63.mp3",
+    "67": "audio/vsco/INS-060/67.mp3",
+    "74": "audio/vsco/INS-060/74.mp3",
+    "81": "audio/vsco/INS-060/81.mp3"
+   },
+   "sfz": "TrumpetSus.sfz"
+  },
+  "INS-062": {
+   "notes": {
+    "43": "audio/vsco/INS-062/43.mp3",
+    "50": "audio/vsco/INS-062/50.mp3",
+    "57": "audio/vsco/INS-062/57.mp3",
+    "74": "audio/vsco/INS-062/74.mp3"
+   },
+   "sfz": "FHornSus.sfz"
+  },
+  "INS-063": {
+   "notes": {
+    "41": "audio/vsco/INS-063/41.mp3",
+    "46": "audio/vsco/INS-063/46.mp3",
+    "50": "audio/vsco/INS-063/50.mp3",
+    "60": "audio/vsco/INS-063/60.mp3",
+    "65": "audio/vsco/INS-063/65.mp3"
+   },
+   "sfz": "TromboneSus.sfz"
+  },
+  "INS-065": {
+   "notes": {
+    "29": "audio/vsco/INS-065/29.mp3",
+    "34": "audio/vsco/INS-065/34.mp3",
+    "39": "audio/vsco/INS-065/39.mp3",
+    "46": "audio/vsco/INS-065/46.mp3",
+    "50": "audio/vsco/INS-065/50.mp3"
+   },
+   "sfz": "TubaSus.sfz"
+  },
+  "INS-066": {
+   "notes": {
+    "42": "audio/vsco/INS-066/42.mp3",
+    "46": "audio/vsco/INS-066/46.mp3",
+    "49": "audio/vsco/INS-066/49.mp3",
+    "52": "audio/vsco/INS-066/52.mp3",
+    "54": "audio/vsco/INS-066/54.mp3"
+   },
+   "sfz": "Timpani.sfz"
+  },
+  "INS-068": {
+   "notes": {
+    "72": "audio/vsco/INS-068/72.mp3",
+    "79": "audio/vsco/INS-068/79.mp3",
+    "84": "audio/vsco/INS-068/84.mp3",
+    "91": "audio/vsco/INS-068/91.mp3",
+    "96": "audio/vsco/INS-068/96.mp3"
+   },
+   "sfz": "Glockenspiel.sfz"
+  },
+  "INS-069": {
+   "notes": {
+    "48": "audio/vsco/INS-069/48.mp3",
+    "55": "audio/vsco/INS-069/55.mp3",
+    "59": "audio/vsco/INS-069/59.mp3",
+    "65": "audio/vsco/INS-069/65.mp3",
+    "72": "audio/vsco/INS-069/72.mp3",
+    "79": "audio/vsco/INS-069/79.mp3",
+    "83": "audio/vsco/INS-069/83.mp3"
+   },
+   "sfz": "Marimba.sfz"
+  },
+  "INS-071": {
+   "notes": {
+    "60": "audio/vsco/INS-071/60.mp3",
+    "67": "audio/vsco/INS-071/67.mp3",
+    "72": "audio/vsco/INS-071/72.mp3",
+    "77": "audio/vsco/INS-071/77.mp3"
+   },
+   "sfz": "TubularBells.sfz"
+  },
+  "INS-083": {
+   "notes": {
+    "33": "audio/vsco/INS-083/33.mp3",
+    "37": "audio/vsco/INS-083/37.mp3",
+    "41": "audio/vsco/INS-083/41.mp3",
+    "45": "audio/vsco/INS-083/45.mp3",
+    "49": "audio/vsco/INS-083/49.mp3",
+    "53": "audio/vsco/INS-083/53.mp3",
+    "57": "audio/vsco/INS-083/57.mp3",
+    "61": "audio/vsco/INS-083/61.mp3",
+    "65": "audio/vsco/INS-083/65.mp3",
+    "69": "audio/vsco/INS-083/69.mp3",
+    "73": "audio/vsco/INS-083/73.mp3",
+    "77": "audio/vsco/INS-083/77.mp3",
+    "81": "audio/vsco/INS-083/81.mp3",
+    "85": "audio/vsco/INS-083/85.mp3"
+   },
+   "sfz": "UprightPiano.sfz"
+  },
+  "INS-085": {
+   "notes": {
+    "36": "audio/vsco/INS-085/36.mp3",
+    "42": "audio/vsco/INS-085/42.mp3",
+    "48": "audio/vsco/INS-085/48.mp3",
+    "54": "audio/vsco/INS-085/54.mp3",
+    "60": "audio/vsco/INS-085/60.mp3",
+    "66": "audio/vsco/INS-085/66.mp3",
+    "72": "audio/vsco/INS-085/72.mp3",
+    "78": "audio/vsco/INS-085/78.mp3",
+    "84": "audio/vsco/INS-085/84.mp3"
+   },
+   "sfz": "OrganLoud.sfz"
+  },
+  "perc": {
+   "hits": {
+    "bd": "audio/vsco/perc/bd.mp3",
+    "snare": "audio/vsco/perc/snare.mp3",
+    "claves": "audio/vsco/perc/claves.mp3",
+    "conga_open": "audio/vsco/perc/conga_open.mp3",
+    "conga_tap": "audio/vsco/perc/conga_tap.mp3",
+    "quinto": "audio/vsco/perc/quinto.mp3",
+    "tumba": "audio/vsco/perc/tumba.mp3",
+    "tamb": "audio/vsco/perc/tamb.mp3"
+   },
+   "sfz": "GM-StylePerc.sfz"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "built_at": "2026-12-20T07:12:25.312Z",
+ "files": {
+  "README.md": {
+   "bytes": 2108,
+   "sha256": "1a02456ce0ecbb7b1002d000d4998691cc64cbfba06ffc3b44273f9ec0f57fe5"
+  },
+  "audition_data.md": {
+   "bytes": 20239,
+   "sha256": "53dd3e03d123c1128b6b4550e42b0fc3d13d574fd121fd203270030675e9e2e9"
+  },
+  "beginner_design_rules.json": {
+   "bytes": 27715,
+   "sha256": "b4e0caf01f65a5a44338aa2d2391f54191c909ce0d4f6c6144398d01aa740a75"
+  },
+  "changelog.md": {
+   "bytes": 1705,
+   "sha256": "2854b3047fab1e3fcaa07c2d6b672a2d28acb6780d1969460539e7323bacb085"
+  },
+  "data_dictionary.md": {
+   "bytes": 2193,
+   "sha256": "40657021733d3ce78326bb67aee2cb5f9fd6dfc7b05f55e94f421a5c62448a09"
+  },
+  "integrated_knowledge_database.csv": {
+   "bytes": 216707,
+   "sha256": "02b77effb8c6f224aff645aeef208737ea46c8ed070828db7504649b7ca7438e"
+  },
+  "integrated_knowledge_database.json": {
+   "bytes": 808274,
+   "sha256": "b7ced1f6c5f18be48b8bf4f6a8d7da4d0cd96fe0a53db432296c13e519cb613a"
+  },
+  "knowledge_schema.json": {
+   "bytes": 3247,
+   "sha256": "ad60bf02d7b4a4e7c80fc30cce6103eaa3657c44d5f03cc6aa57e2f42e370c1c"
+  },
+  "music_design_presets.json": {
+   "bytes": 38935,
+   "sha256": "f9ab636ca4ee19d611f9d2c3b594e1861dac5348dc06ae973dd0d6fbf6c08690"
+  },
+  "service_specs_and_conversion.json": {
+   "bytes": 44969,
+   "sha256": "f3348f791b5af6cf92580d73e4997461ce0f6b7e3b0fc886051a7a94cb2f3dc1"
+  },
+  "sources.md": {
+   "bytes": 20121,
+   "sha256": "e89016b2ecc034f5f8c1b5890ed3aa16a1863030de611ba43c47fd92c0d2a243"
+  },
+  "taxonomy_and_relations.json": {
+   "bytes": 255573,
+   "sha256": "2252063399c3913b46e62d1b000dec6103f8632fb9518f53cd813ff9faeb2537"
+  },
+  "unresolved_issues.md": {
+   "bytes": 1364,
+   "sha256": "30da2434e4a1e7f39fb7429b08029ba857ad7bbcf222cc7284c112cfb0bf6fda"
+  },
+  "validation_report.md": {
+   "bytes": 2174,
+   "sha256": "3a7d515b68204311319d39c82d60a98dad2b40edf33d5b51b5953a2239081f05"
+  }
+ }
+}

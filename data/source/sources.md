@@ -1,0 +1,98 @@
+# 出典一覧（統合版）
+
+確認方法: official_page_live_verified=公式ページ実表示確認、page_body_opened=ページ本文取得、search_index_only=検索結果のみ（未開封）、unconfirmed_method=方法未記録。確認日は原則2026-12-20。
+
+- **[DR-01-S01]** (search_index_only) Gotham, M. et al. *Open Music Theory 2e*（VIVA/LibreTexts、大学理論課程向け公開教科書）4.1 Harmony, Cadences, and Phrase Endings。信頼性: 高（教育機関公開教材）。適用: 西洋共通実践の和声・終止・機能。 https://human.libretexts.org/@api/deki/pages/232672/pdf/4.1%253A%2bIntroduction%2bto%2bHarmony%252C%2bCadences%252C%2band%2bPhrase%2bEndings.pdf （index）
+- **[DR-01-S02]** (search_index_only) 同上 7.12 Modal Schemas（ポップにおける旋法スキーマ、Biamonte/Taggの研究に基づく旨を明記）。信頼性: 高。 https://human.libretexts.org/@api/deki/pages/232751/pdf/7.12%253A%2bModal%2bSchemas.pdf （index）
+- **[DR-01-S03]** (search_index_only) 同上 4.15 Extended Tonicization and Modulation。信頼性: 高。 https://human.libretexts.org/@api/deki/pages/232686/pdf/4.15%253A%2bExtended%2bTonicization%2band%2bModulation%2bto%2bClosely%2bRelated%2bKeys.pdf （index）
+- **[DR-01-S04]** (search_index_only) University of Edinburgh, *Fundamentals of Music Theory* open textbook（Reid School of Music等）。信頼性: 高（大学OER）。適用: 基礎概念の範囲確認。 https://open.ed.ac.uk/fundamentals-of-music-theory-open-textbook/ （index）
+- **[DR-01-S05]** (search_index_only) Hutchinson, R. *Music Theory for the 21st-Century Classroom*（Univ. of Puget Sound、4学期課程、Penn State図書館目録）。信頼性: 高。適用: 章立て・モチーフ変形・ポピュラー形式・伴奏テクスチャ等の範囲。 https://catalog.libraries.psu.edu/catalog/34530119 （index）
+- **[DR-01-S06]** (search_index_only) Lahdelma, I. & Eerola, T. (2020) Cultural familiarity and musical expertise impact the pleasantness of consonance/dissonance but not its perceived tension. *Scientific Reports* 10:8693（Durham University）。信頼性: 高（査読論文）。適用: 協和/不協和と文化・経験。 https://pmc.ncbi.nlm.nih.gov/articles/PMC7250829/ （index）
+- **[DR-01-S07]** (search_index_only) Berklee Online, *Art of Mixing*（Music Production and Engineering）。信頼性: 高（音楽大学カリキュラム）。適用: ミキシング分類（バランス/EQ/圧縮/残響/定位/自動化）。具体的手法の詳細は非公開のため分類根拠として使用。 https://online.berklee.edu/courses/art-of-mixing （index）
+- **[DR-01-S09]** (search_index_only) Tempo, Dynamics and Articulation Markings Explained。信頼性: 中（教育系二次資料。BPM目安は複数資料で一致を確認）。適用: テンポ用語の慣用BPM範囲・強弱・奏法定義。 https://www.free-music-sheets.com/en/lessons/tempo-dynamics （index）
+- **[DR-01-S10]** (search_index_only) EarMaster, Chapter 2.3 Melody。信頼性: 中（教育資料）。適用: モチーフ/フレーズ/輪郭/装飾/対位法の定義。 https://www.earmaster.com/music-theory-online/ch02/chapter-2-3.html （index）
+- **[DR-01-S11]** (search_index_only) Musical Form: Binary, Ternary, Rondo and Sonata（Tutorials Center）ほか形式解説。信頼性: 中。適用: 形式の定義・図式。 https://tutorialscenter.com/music-theory/form-binary-ternary-rondo-and-sonata （index）
+- **[DR-01-S12]** (search_index_only) Video Game Music: How It Is Composed and Implemented（DEV Community）／Adaptive Music解説。信頼性: 中（実務系二次資料）。適用: ループ/レイヤー/状態遷移、映画との差異。 https://dev.to/aplusgamesstudio/video-game-music-how-it-is-composed-and-implemented-1969 （index）
+- **[DR-01-S13]** (search_index_only) コトバンク「音階」（精選版 日本国語大辞典／音楽事典系項目）。信頼性: 中〜高（辞典）。適用: 日本音階・テトラコルド・核音・ヨナ抜き、非西洋の注意。 https://kotobank.jp/word/%E9%9F%B3%E9%9A%8E-41830 （index）
+- **[DR-01-S14]** (search_index_only) Suno prompting 二次資料（公式ヘルプを引用・整理したと主張するガイド）。信頼性: 低〜中（公式一次資料未確認）。適用: Style/Lyrics分離・構造タグの現状把握のみ。**要公式再確認**。 https://aipromptgeneer.com/craft/cheatsheets/suno/ （index）
+- **[DR-01-S15]** (search_index_only) Encyclopaedia Britannica, Harmony（調性・機能和声・転調の歴史的説明）。信頼性: 高（事典）。 https://mendel-preview.dev-ext.britannica.com/art/harmony-music/Classical-Western-harmony （index、プレビューURLのため引用時は要再確認）
+- **[DR-01-S16]** (search_index_only) The Common Tone, Texture/Drones/Pedals/Layers ほか、編曲レイヤー解説。信頼性: 中。適用: テクスチャ・役割・オスティナート。 https://www.thecommontone.com/textbook/1-7-texture-drones-pedals-and-layers/ （index）
+- **[DR-01-S17]** (search_index_only) The Common Tone, Measure for Meter（単純/複合拍子・シンコペーション・スウィング）。信頼性: 中。 https://www.thecommontone.com/textbook/1-6-measure-for-meter/ （index）
+- **[DR-01-S18]** (search_index_only) Instrumentation and Orchestration（Philharmonia楽器ガイド等を参照する解説）。信頼性: 中。適用: 音域配置・重ね・色彩計画の原則。 https://content.gregherburger.com/articles/instrumentation-and-orchestration （index）
+- **[DR-01-S19]** (search_index_only) Philharmonia Orchestra, Instruments（例: Harp）。信頼性: 高（オーケストラ公式）。適用: 楽器音域・奏法の一次確認の入口。 https://philharmonia.co.uk/resources/instruments/harp/ （index）
+- **[DR-01-S20]** (search_index_only) Mixing and Production Basics ほかミキシング実務資料。信頼性: 中（実務慣行）。適用: 定位・周波数配置等の慣行。 https://mcp.deadbrands.co/hub/skills/mixing-and-production-basics （index）
+- **[DR-02-S01]** (search_index_only) Encyclopaedia Britannica「Hornbostel-Sachs system」分類の学術的枠組み。https://mendel-qa.dev-ext.britannica.com/art/How-does-the-Hornbostel-Sachs-system-classify-musical-instruments （index、ミラー経由のため正式URLでの再確認推奨）
+- **[DR-02-S02]** (search_index_only) Philharmonia Orchestra 学校向け教材「What is an orchestra?」オーケストラ4族と編成。https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2024/05/21122151/Schools-Teacher-Resource-booklet-3-What-is-an-orchestra.pdf （index）
+- **[DR-02-S03]** (search_index_only) The Metropolitan Museum of Art 楽器コレクション。箏 https://www.metmuseum.org/art/collection/search/503340 ／三味線 https://www.metmuseum.org/art/collection/search/503799 ／尺八 https://www.metmuseum.org/art/collection/search/500684 ／ハルダンゲルフィドル https://www.metmuseum.org/art/collection/search/506065 ／ニッケルハルパ https://www.metmuseum.org/art/collection/search/501567 ／部門概要 https://www.metmuseum.org/departments/musical-instruments （index、博物館一次資料）
+- **[DR-02-S04]** (search_index_only) Britannica「Maqam」https://britannica.com/art/maqam-music ／「Islamic arts: Music」https://www.britannica.com/topic/Islamic-arts/Music （index）
+- **[DR-02-S05]** (search_index_only) Britannica「Gamelan」https://mendel-qa.dev-ext.britannica.com/print/article/224911 ／「Pathet」https://www.britannica.com/print/article/446364 （index）
+- **[DR-02-S06]** (search_index_only) Britannica Kids 関連項目要約（raga/tala/shruti）https://kids.britannica.com/kids/article/alap/5351/related/main?page=1 （index、要約資料のため専門書での補強推奨）
+- **[DR-02-S07]** (search_index_only) 日本音階の二次的整理（名称不一致の指摘含む）https://armonai.app/en/lessons/japanese-pentatonic-scales （index、二次資料）
+- **[DR-02-S08]** (search_index_only) 西アフリカ音楽教材（タイムライン/ポリリズム）https://university2u.com/music-performing-arts/music-west-africa/timelines-polyrhythm-and-drum-ensembles/ （index、二次資料）
+- **[DR-02-S09]** (search_index_only) Britannica「Western music」時代区分 https://mendel-qa.dev-ext.britannica.com/art/Western-music （index）
+- **[DR-02-S10]** (search_index_only) Britannica「Timbre」https://www.britannica.com/science/timbre ／「Instrumentation」要約 https://www.britannica.com/summary/instrumentation-music （index、奏法の定義）
+- **[DR-02-S11]** (search_index_only) Britannica「Singing」https://www.britannica.com/art/singing （index、ベルカント/スキャット/ヨーデル/喉歌等）
+- **[DR-02-S12]** (search_index_only) General MIDI System Level 1 Specification（MMA RP-003、Stanford CCRMA掲載コピー）https://ccrma.stanford.edu/~esteban/teaching/McGill_MUMT306/RP-003_General_MIDI_System_Level_1_Specification_96-1-4_0.1.pdf （index、規格本文）
+- **[DR-02-S13]** (page_body_opened) Tone.js 公式リポジトリ/ライセンス https://github.com/Tonejs/Tone.js ／ https://github.com/Tonejs/Tone.js/blob/dev/LICENSE.md （opened、MIT確認）
+- **[DR-02-S14]** (page_body_opened) MDN「Web Audio API best practices」https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices （opened、自動再生ポリシー・Tone.js言及）
+- **[DR-02-S15]** (page_body_opened) Versilian Studios 公式「VSCO 2: Community Edition」https://versilian-studios.com/vsco-community/ （opened、CC0・3GB確認）
+- **[DR-02-S16]** (page_body_opened) GeneralUser GS 公式リポジトリ https://github.com/mrbumpy409/GeneralUser-GS （opened、261プリセット/30.7MB）／ライセンス文ミラー https://scancode-licensedb.aboutcode.org/generaluser-gs-2.0.html （index）
+- **[DR-02-S17]** (search_index_only) Debian copyright（MuseScore_General/FluidR3Mono/FluidR3 MIT系統）https://people.debian.org/~tg/sf/musescore-general-soundfont-small.copyright ／MuseScore公式SoundFont一覧 https://musescore.org/en/print/book/export/html/101 （index）
+- **[DR-02-S18]** (search_index_only) Salamander Grand Piano V3 クレジット（CC BY 3.0、Alexander Holm）https://piano.org/credits/ （index、二次表示。配布元リポジトリでの再確認推奨）
+- **[DR-02-S19]** (search_index_only) Sonatina Symphonic Orchestra README（CC Sampling Plus 1.0、出自不確実性の記載）https://raw.githubusercontent.com/heath3n/sso/master/README.md （index）
+- **[DR-03-SRC-01]** (unconfirmed_method) Juslin 2013 BRECVEMA総説、査読・高、機序分類に適用。https://pubmed.ncbi.nlm.nih.gov/23769678
+- **[DR-03-SRC-02]** (unconfirmed_method) Noguchi et al. 調性/テンポ、査読・中高、西洋古典文脈。https://www.jstage.jst.go.jp/article/ijae/25/1/25_IJAE-D-25-00008/_pdf
+- **[DR-03-SRC-03]** (unconfirmed_method) van der Zwaag et al. 2011 テンポ/調性/打撃性、査読・中、ポップ/ロック。https://www.researchgate.net/publication/228473265_Emotional_and_psychophysiological_responses_to_tempo_mode_and_percussiveness
+- **[DR-03-SRC-04]** (unconfirmed_method) Færøvik & Specht 2026 テンポ/調性とGEMS、査読・中。https://pubmed.ncbi.nlm.nih.gov/42149877/
+- **[DR-03-SRC-05]** (unconfirmed_method) GEMS/表現-喚起区別、学術・中高。http://eprints.eai.eu/id/eprint/9070/1/17450.pdf
+- **[DR-03-SRC-06]** (unconfirmed_method) Coutinho & Dibben 2013 音響手がかり、査読・高。https://livrepository.liverpool.ac.uk/3002878/1/CoutinhoDibben2012_Submission3_Accepted4Publication.pdf
+- **[DR-03-SRC-07]** (unconfirmed_method) McAdams et al. 2017 音色と感情要約、査読・中。https://www.mendeley.com/catalogue/9f2a49ef-0c4a-3406-a732-7e9a7ea22c5a/
+- **[DR-03-SRC-08]** (unconfirmed_method) 平均音高と感情、査読・中高。https://online.ucpress.edu/mp/article-abstract/35/4/518/110144/Average-Pitch-Height-and-Perceived-Emotional
+- **[DR-03-SRC-09]** (unconfirmed_method) Witek et al. 2014 シンコペーション/グルーヴ、査読・高、ファンク文脈。https://pmc.ncbi.nlm.nih.gov/articles/PMC3989225/
+- **[DR-03-SRC-10]** (unconfirmed_method) Lahdelma et al. 2020 協和/不協和と文化親近性、査読・高。https://pmc.ncbi.nlm.nih.gov/articles/PMC7250829/
+- **[DR-03-SRC-11]** (unconfirmed_method) Di Stefano et al. 協和/不協和総説、査読・高。https://www.sciencedirect.com/science/article/pii/S1571064522000665
+- **[DR-03-SRC-12]** (unconfirmed_method) Barrett et al. 2010 音楽喚起郷愁、査読・高。http://frederickbarrett.kimusubi.net/sites/default/files/frederickbarrett.kimusubi.net/Barrett2010Emo.pdf
+- **[DR-03-SRC-13]** (unconfirmed_method) Vuoskoski & Eerola 2017 悲しい音楽と感動、査読・高。https://pmc.ncbi.nlm.nih.gov/articles/PMC5359245/
+- **[DR-03-SRC-14]** (unconfirmed_method) Sachs et al. 2015 悲しい音楽総説、査読・高。https://rcastoragev2.blob.core.windows.net/46e43659fe5bae181f17522f5954a1d6/PMC4513245.pdf
+- **[DR-03-SRC-15]** (unconfirmed_method) Stevens 2012 異文化音楽認知総説、査読・高。https://onlinelibrary.wiley.com/doi/10.1111/j.1756-8765.2012.01215.x
+- **[DR-03-SRC-16]** (unconfirmed_method) Huron期待理論書評、学術・中高。https://research.gold.ac.uk/id/eprint/7/1/PSY-Stewart2007b_GRO.pdf
+- **[DR-03-SRC-17]** (unconfirmed_method) Bribitzer-Stull ライトモティーフ書籍情報、専門書・中高。https://www.researchgate.net/publication/290519487_Understanding_the_leitmotif_From_wagner_to_hollywood_film_music
+- **[DR-03-SRC-18]** (unconfirmed_method) Hutchings & McCormack 適応型ゲーム音楽、査読・中高。https://ar5iv.labs.arxiv.org/html/1907.01154
+- **[DR-03-SRC-19]** (unconfirmed_method) Plut et al. 適応音楽と緊張、学会・中。https://www.researchgate.net/publication/336097325_Music_Matters_An_empirical_study_on_the_effects_of_adaptive_music_on_experienced_and_perceived_player_affect
+- **[DR-03-SRC-20]** (unconfirmed_method) JRPG戦闘テーマ分析、査読誌・高、JRPG文脈。https://online.ucpress.edu/jsmg/article/2/2/1/116914/Sounding-the-GrindMusicospatial-Stasis-in-JRPG?searchresult=1
+- **[DR-03-SRC-21]** (unconfirmed_method) NACVGM要旨集（街/フィールド/ダンジョン/戦闘形式）、学会要旨・中。https://nacvgm.org/wp-content/uploads/2025/03/2020-Abstracts.pdf
+- **[DR-03-SRC-22]** (unconfirmed_method) JBG音楽院フィルムスコアリング解説、商業教材・低中、実務慣習参考。https://jbg-ongakuin.com/staff-blog/20250624/
+- **[DR-03-SRC-23]** (unconfirmed_method) Wilson et al. 2026 不協和と畏怖、査読・中、N=50。https://pmc.ncbi.nlm.nih.gov/articles/PMC13133069/
+- **[DR-03-SRC-24]** (unconfirmed_method) Agrawal et al. 2020 没入定義総説、査読・高。https://aes.org/publications/elibrary-page/20857.pdf
+- **[DR-03-SRC-25]** (unconfirmed_method) ゲーム音響系統的レビュー2026、査読・中高、証拠予備的。https://pmc.ncbi.nlm.nih.gov/articles/PMC13712732/
+- **[DR-03-SRC-26]** (unconfirmed_method) 映画音楽旋法解説、一般教材・低、慣習ラベル参考のみ。https://armonai.app/en/lessons/scales-for-film-music
+- **[DR-03-SRC-27]** (unconfirmed_method) 借用和音解説、一般教材・低。https://tonuslab.app/notes/22-modal-interchange
+- **[DR-03-SRC-28]** (unconfirmed_method) 日本五音音階解説、一般教材・低中、名称揺れ注意。https://armonai.app/en/lessons/japanese-pentatonic-scales
+- **[DR-03-SRC-29]** (unconfirmed_method) Yang 音楽的エキゾチシズム/オリエンタリズム、大学誌・中。http://journals.ed.ac.uk/music-ology-eca/article/download/8031/12021/
+- **[DR-03-SRC-30]** (unconfirmed_method) Sunoプロンプト二次解説、非公式・低、未検証。https://prompt-architects.com/blog/173-suno-music-prompt-templates
+- **[DR-04-S01]** (official_page_live_verified) verified live, Suno公式トップ（v6.1最新、MCPリンク等） https://suno.com/
+- **[DR-04-S02]** (official_page_live_verified) verified live, Suno公式料金（モデル/プラン/権利） https://suno.com/pricing
+- **[DR-04-S03]** (official_page_live_verified) verified live, Suno公式ヘルプ v6.1 FAQ https://help.suno.com/en/articles/15140993
+- **[DR-04-S04]** (official_page_live_verified) verified live, Suno公式ヘルプ v6 FAQ（Simple/Variety/Max Mode/退役） https://help.suno.com/en/articles/13924481
+- **[DR-04-S05]** (search_index_only) index, 第三者 Sunoガイド（文字数実測） https://apmonster.ai/guides/suno/
+- **[DR-04-S06]** (search_index_only) index, 第三者 Exclude解説 https://songsmith.studio/blog/suno-negative-prompts-guide
+- **[DR-04-S07]** (search_index_only) index, 第三者 Custom Mode解説（公式help引用） https://undetectr.com/blog/suno-ai-custom-mode-guide
+- **[DR-04-S08]** (search_index_only) index, 第三者 Sunoインスト実測 https://music2prompt.app/blog/suno-instrumental-prompt/
+- **[DR-04-S09]** (search_index_only) index, 第三者 日本語Sunoガイド（v6.1対応） https://kujaku-x.com/suno-ai-prompt-template-200/
+- **[DR-04-S10]** (search_index_only) index, 第三者 旧モデル期の日英実験記録 https://note.com/rosy_puma1215/n/n4375dce30879
+- **[DR-04-S11]** (search_index_only) index, 第三者 BPM等のコミュニティ集約 https://github.com/zarlor/suno-band-manager/blob/HEAD/src/skills/suno-style-prompt-builder/references/model-prompt-strategies.md
+- **[DR-04-S12]** (page_body_opened) opened, Udio公式 guidance tags https://help.udio.com/en/articles/11166249-level-up-your-creations-with-guidance-tags
+- **[DR-04-S13]** (page_body_opened) opened, Udio公式 Create Your First Song https://help.udio.com/en/articles/10715838-create-your-first-song
+- **[DR-04-S14]** (page_body_opened) opened, Udio公式 WMG提携/移行期ToS https://help.udio.com/en/articles/12874375-udio-warner-music-group-wmg-partnership
+- **[DR-04-S15]** (search_index_only) index, 第三者 Udio料金/権利 https://whathetech.net/ai-compare/tools/udio
+- **[DR-04-S16]** (page_body_opened) opened, Stability公式API Text-to-Audio https://docs.stability.ai/api-reference/stable-audio-2/text-to-audio
+- **[DR-04-S17]** (page_body_opened) opened, Stability公式 Stable Audio 3推論ドキュメント https://github.com/Stability-AI/stable-audio-3/blob/main/docs/workflows/inference.md
+- **[DR-04-S18]** (search_index_only) index, Stability公式解説（プラン/商用） https://stability.ai/explainers/make-music-online-with-ai-stable-audio-in-browser
+- **[DR-04-S19]** (page_body_opened) opened, Google公式 Lyria 4発表（2026-12-15） https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+- **[DR-04-S20]** (search_index_only) index, Google Cloud公式 Lyriaプロンプトガイド（旧系） https://cloud.google.com/vertex-ai/generative-ai/docs/music/music-gen-prompt-guide
+- **[DR-04-S21]** (page_body_opened) opened, ElevenLabs公式 Composition plans https://elevenlabs.docs.buildwithfern.com/docs/eleven-api/guides/how-to/music/composition-plans
+- **[DR-04-S22]** (search_index_only) index, 第三者 Eleven Musicガイド https://apmonster.ai/guides/eleven-music/
+- **[DR-04-S23]** (page_body_opened) opened, Meta公式 MusicGenモデルカード https://facebookresearch.github.io/audiocraft/model_cards/MUSICGEN_MODEL_CARD.html
+- **[DR-04-S24]** (search_index_only) index, 第三者 Mureka V9.5 API https://wavespeed.ai/blog/audio-and-voice-models/mureka-v9-5-music-api/
+- **[DR-04-S25]** (search_index_only) index, Hugging Face ACE-Stepドキュメント https://huggingface.co/docs/diffusers/v0.38.0/api/pipelines/ace_step.md
+- **[DR-04-S26]** (search_index_only) index, 第三者 Suno API/MCP状況 https://mozartai.com:443/developers/compare/does-suno-have-an-api

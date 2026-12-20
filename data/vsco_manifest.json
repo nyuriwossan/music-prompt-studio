@@ -1,0 +1,698 @@
+{
+ "INS-001": {
+  "sfz": "SViolinVib.sfz",
+  "notes": {
+   "55": {
+    "file": "audio/vsco/INS-001/55.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-001/60.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-001/64.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-001/69.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-001/76.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-001/81.mp3",
+    "original": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav"
+   }
+  }
+ },
+ "INS-001_spic": {
+  "sfz": "SViolinSpic.sfz",
+  "notes": {
+   "55": {
+    "file": "audio/vsco/INS-001_spic/55.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_G2_v2_rr1.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-001_spic/60.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_C3_v2_rr1.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-001_spic/64.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_E3_v2_rr1.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-001_spic/69.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_A3_v2_rr1.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-001_spic/76.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_E4_v2_rr1.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-001_spic/81.mp3",
+    "original": "Strings/Solo Violin/spic/LLVln_spic_A4_v2_rr1.wav"
+   }
+  }
+ },
+ "INS-001_pizz": {
+  "sfz": "SViolinPizz.sfz",
+  "notes": {
+   "55": {
+    "file": "audio/vsco/INS-001_pizz/55.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_G3_f_RR1.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-001_pizz/60.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_C4_f_RR1.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-001_pizz/64.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_E4_f_RR1.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-001_pizz/69.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_A4_f_RR1.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-001_pizz/76.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_E5_f_RR1.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-001_pizz/81.mp3",
+    "original": "Strings/Solo Violin/Pizz/LLVln_Pizz_A5_f_RR1.wav"
+   }
+  }
+ },
+ "INS-001_trem": {
+  "sfz": "SViolinTrem.sfz",
+  "notes": {
+   "55": {
+    "file": "audio/vsco/INS-001_trem/55.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_G2_v2_rr1.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-001_trem/60.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_C3_v2_rr1.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-001_trem/64.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_E3_v2_rr1.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-001_trem/69.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_A3_v2_rr1.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-001_trem/76.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_E4_v2_rr1.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-001_trem/81.mp3",
+    "original": "Strings/Solo Violin/Trem/LLVln_trem_A4_v2_rr1.wav"
+   }
+  }
+ },
+ "INS-002": {
+  "sfz": "ViolaEnsSusVib.sfz",
+  "notes": {
+   "48": {
+    "file": "audio/vsco/INS-002/48.mp3",
+    "original": "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v2_1.wav"
+   },
+   "52": {
+    "file": "audio/vsco/INS-002/52.mp3",
+    "original": "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v2_1.wav"
+   },
+   "59": {
+    "file": "audio/vsco/INS-002/59.mp3",
+    "original": "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav"
+   },
+   "65": {
+    "file": "audio/vsco/INS-002/65.mp3",
+    "original": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v2_1.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-002/69.mp3",
+    "original": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav"
+   }
+  }
+ },
+ "INS-003": {
+  "sfz": "CelloEnsSusVib.sfz",
+  "notes": {
+   "40": {
+    "file": "audio/vsco/INS-003/40.mp3",
+    "original": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav"
+   },
+   "47": {
+    "file": "audio/vsco/INS-003/47.mp3",
+    "original": "Strings/Cello Section/susvib/susvib_B1_v3_1.wav"
+   },
+   "53": {
+    "file": "audio/vsco/INS-003/53.mp3",
+    "original": "Strings/Cello Section/susvib/susvib_F2_v3_1.wav"
+   },
+   "57": {
+    "file": "audio/vsco/INS-003/57.mp3",
+    "original": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-003/64.mp3",
+    "original": "Strings/Cello Section/susvib/susvib_E3_v3_1.wav"
+   }
+  }
+ },
+ "INS-004": {
+  "sfz": "ContrabassSusVB.sfz",
+  "notes": {
+   "30": {
+    "file": "audio/vsco/INS-004/30.mp3",
+    "original": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v3_rr1.wav"
+   },
+   "34": {
+    "file": "audio/vsco/INS-004/34.mp3",
+    "original": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v3_rr1.wav"
+   },
+   "38": {
+    "file": "audio/vsco/INS-004/38.mp3",
+    "original": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v3_rr1.wav"
+   },
+   "42": {
+    "file": "audio/vsco/INS-004/42.mp3",
+    "original": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v3_rr1.wav"
+   },
+   "49": {
+    "file": "audio/vsco/INS-004/49.mp3",
+    "original": "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v3_rr1.wav"
+   }
+  }
+ },
+ "INS-005": {
+  "sfz": "Harp.sfz",
+  "notes": {
+   "45": {
+    "file": "audio/vsco/INS-005/45.mp3",
+    "original": "Strings/Harp/KSHarp_A2_mf.wav"
+   },
+   "52": {
+    "file": "audio/vsco/INS-005/52.mp3",
+    "original": "Strings/Harp/KSHarp_E3_mf.wav"
+   },
+   "59": {
+    "file": "audio/vsco/INS-005/59.mp3",
+    "original": "Strings/Harp/KSHarp_B3_mf.wav"
+   },
+   "65": {
+    "file": "audio/vsco/INS-005/65.mp3",
+    "original": "Strings/Harp/KSHarp_F4_mf.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-005/69.mp3",
+    "original": "Strings/Harp/KSHarp_A4_mf.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-005/76.mp3",
+    "original": "Strings/Harp/KSHarp_E5_mf.wav"
+   },
+   "83": {
+    "file": "audio/vsco/INS-005/83.mp3",
+    "original": "Strings/Harp/KSHarp_B5_mf.wav"
+   }
+  }
+ },
+ "INS-036": {
+  "sfz": "FluteSusVib.sfz",
+  "notes": {
+   "60": {
+    "file": "audio/vsco/INS-036/60.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav"
+   },
+   "64": {
+    "file": "audio/vsco/INS-036/64.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-036/69.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav"
+   },
+   "76": {
+    "file": "audio/vsco/INS-036/76.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-036/81.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav"
+   },
+   "88": {
+    "file": "audio/vsco/INS-036/88.mp3",
+    "original": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav"
+   }
+  }
+ },
+ "INS-037": {
+  "sfz": "PiccoloSus.sfz",
+  "notes": {
+   "67": {
+    "file": "audio/vsco/INS-037/67.mp3",
+    "original": "Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav"
+   },
+   "72": {
+    "file": "audio/vsco/INS-037/72.mp3",
+    "original": "Woodwinds/Piccolo/Sus/piccolo_C5_sustain1.wav"
+   },
+   "79": {
+    "file": "audio/vsco/INS-037/79.mp3",
+    "original": "Woodwinds/Piccolo/Sus/piccolo_G5_sustain1.wav"
+   },
+   "84": {
+    "file": "audio/vsco/INS-037/84.mp3",
+    "original": "Woodwinds/Piccolo/Sus/piccolo_C6_sustain1.wav"
+   },
+   "91": {
+    "file": "audio/vsco/INS-037/91.mp3",
+    "original": "Woodwinds/Piccolo/Sus/piccolo_G6_sustain1.wav"
+   }
+  }
+ },
+ "INS-038": {
+  "sfz": "OboeSusVib.sfz",
+  "notes": {
+   "58": {
+    "file": "audio/vsco/INS-038/58.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v3_Main.wav"
+   },
+   "62": {
+    "file": "audio/vsco/INS-038/62.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_D3_v3_Main.wav"
+   },
+   "70": {
+    "file": "audio/vsco/INS-038/70.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v3_Main.wav"
+   },
+   "74": {
+    "file": "audio/vsco/INS-038/74.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav"
+   },
+   "82": {
+    "file": "audio/vsco/INS-038/82.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v3_Main.wav"
+   },
+   "86": {
+    "file": "audio/vsco/INS-038/86.mp3",
+    "original": "Woodwinds/Oboe/Vib/Oboe_Vib_D5_v3_Main.wav"
+   }
+  }
+ },
+ "INS-040": {
+  "sfz": "ClarinetSus.sfz",
+  "notes": {
+   "53": {
+    "file": "audio/vsco/INS-040/53.mp3",
+    "original": "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v3_rr1_sum.wav"
+   },
+   "58": {
+    "file": "audio/vsco/INS-040/58.mp3",
+    "original": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v3_rr1_sum.wav"
+   },
+   "62": {
+    "file": "audio/vsco/INS-040/62.mp3",
+    "original": "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v3_rr1_sum.wav"
+   },
+   "70": {
+    "file": "audio/vsco/INS-040/70.mp3",
+    "original": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v3_rr1_sum.wav"
+   },
+   "74": {
+    "file": "audio/vsco/INS-040/74.mp3",
+    "original": "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v3_rr1_sum.wav"
+   }
+  }
+ },
+ "INS-042": {
+  "sfz": "BassoonSus.sfz",
+  "notes": {
+   "37": {
+    "file": "audio/vsco/INS-042/37.mp3",
+    "original": "Woodwinds/Bassoon/sus/PSBassoon_C#1_v2_1.wav"
+   },
+   "41": {
+    "file": "audio/vsco/INS-042/41.mp3",
+    "original": "Woodwinds/Bassoon/sus/PSBassoon_F1_v2_1.wav"
+   },
+   "45": {
+    "file": "audio/vsco/INS-042/45.mp3",
+    "original": "Woodwinds/Bassoon/sus/PSBassoon_A1_v2_1.wav"
+   },
+   "55": {
+    "file": "audio/vsco/INS-042/55.mp3",
+    "original": "Woodwinds/Bassoon/sus/PSBassoon_G2_v2_1.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-042/60.mp3",
+    "original": "Woodwinds/Bassoon/sus/PSBassoon_C3_v2_1.wav"
+   }
+  }
+ },
+ "INS-060": {
+  "sfz": "TrumpetSus.sfz",
+  "notes": {
+   "57": {
+    "file": "audio/vsco/INS-060/57.mp3",
+    "original": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_A2_v3_rr1.wav"
+   },
+   "63": {
+    "file": "audio/vsco/INS-060/63.mp3",
+    "original": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_D#3_v3_rr1.wav"
+   },
+   "67": {
+    "file": "audio/vsco/INS-060/67.mp3",
+    "original": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav"
+   },
+   "74": {
+    "file": "audio/vsco/INS-060/74.mp3",
+    "original": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v3_rr1.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-060/81.mp3",
+    "original": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_A4_v3_rr1.wav"
+   }
+  }
+ },
+ "INS-062": {
+  "sfz": "FHornSus.sfz",
+  "notes": {
+   "43": {
+    "file": "audio/vsco/INS-062/43.mp3",
+    "original": "Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav"
+   },
+   "50": {
+    "file": "audio/vsco/INS-062/50.mp3",
+    "original": "Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav"
+   },
+   "57": {
+    "file": "audio/vsco/INS-062/57.mp3",
+    "original": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav"
+   },
+   "74": {
+    "file": "audio/vsco/INS-062/74.mp3",
+    "original": "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav"
+   }
+  }
+ },
+ "INS-063": {
+  "sfz": "TromboneSus.sfz",
+  "notes": {
+   "41": {
+    "file": "audio/vsco/INS-063/41.mp3",
+    "original": "Brass/Tenor Trombone/sus/tenortbn_sus_F1_v3_1.wav"
+   },
+   "46": {
+    "file": "audio/vsco/INS-063/46.mp3",
+    "original": "Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v3_1.wav"
+   },
+   "50": {
+    "file": "audio/vsco/INS-063/50.mp3",
+    "original": "Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-063/60.mp3",
+    "original": "Brass/Tenor Trombone/sus/tenortbn_sus_C3_v3_1.wav"
+   },
+   "65": {
+    "file": "audio/vsco/INS-063/65.mp3",
+    "original": "Brass/Tenor Trombone/sus/tenortbn_sus_F3_v3_1.wav"
+   }
+  }
+ },
+ "INS-065": {
+  "sfz": "TubaSus.sfz",
+  "notes": {
+   "29": {
+    "file": "audio/vsco/INS-065/29.mp3",
+    "original": "Brass/Tuba/sus/Tuba3_sus_F0_v1_rr1_Mid.wav"
+   },
+   "34": {
+    "file": "audio/vsco/INS-065/34.mp3",
+    "original": "Brass/Tuba/sus/Tuba3_sus_A#0_v3_rr1_Mid.wav"
+   },
+   "39": {
+    "file": "audio/vsco/INS-065/39.mp3",
+    "original": "Brass/Tuba/sus/Tuba3_sus_D#1_v3_rr1_Mid.wav"
+   },
+   "46": {
+    "file": "audio/vsco/INS-065/46.mp3",
+    "original": "Brass/Tuba/sus/Tuba3_sus_A#1_v3_rr1_Mid.wav"
+   },
+   "50": {
+    "file": "audio/vsco/INS-065/50.mp3",
+    "original": "Brass/Tuba/sus/Tuba3_sus_D2_v3_rr1_Mid.wav"
+   }
+  }
+ },
+ "INS-066": {
+  "sfz": "Timpani.sfz",
+  "notes": {
+   "42": {
+    "file": "audio/vsco/INS-066/42.mp3",
+    "original": "Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav"
+   },
+   "46": {
+    "file": "audio/vsco/INS-066/46.mp3",
+    "original": "Percussion/Timpani/Timpani2_Hit_v3_rr1_Sum.wav"
+   },
+   "49": {
+    "file": "audio/vsco/INS-066/49.mp3",
+    "original": "Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav"
+   },
+   "52": {
+    "file": "audio/vsco/INS-066/52.mp3",
+    "original": "Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav"
+   },
+   "54": {
+    "file": "audio/vsco/INS-066/54.mp3",
+    "original": "Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav"
+   }
+  }
+ },
+ "INS-068": {
+  "sfz": "Glockenspiel.sfz",
+  "notes": {
+   "72": {
+    "file": "audio/vsco/INS-068/72.mp3",
+    "original": "Percussion/Glock/glock_medium_C5.wav"
+   },
+   "79": {
+    "file": "audio/vsco/INS-068/79.mp3",
+    "original": "Percussion/Glock/glock_medium_G5.wav"
+   },
+   "84": {
+    "file": "audio/vsco/INS-068/84.mp3",
+    "original": "Percussion/Glock/glock_medium_C6.wav"
+   },
+   "91": {
+    "file": "audio/vsco/INS-068/91.mp3",
+    "original": "Percussion/Glock/glock_medium_G6.wav"
+   },
+   "96": {
+    "file": "audio/vsco/INS-068/96.mp3",
+    "original": "Percussion/Glock/glock_medium_C7.wav"
+   }
+  }
+ },
+ "INS-069": {
+  "sfz": "Marimba.sfz",
+  "notes": {
+   "48": {
+    "file": "audio/vsco/INS-069/48.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav"
+   },
+   "55": {
+    "file": "audio/vsco/INS-069/55.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav"
+   },
+   "59": {
+    "file": "audio/vsco/INS-069/59.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav"
+   },
+   "65": {
+    "file": "audio/vsco/INS-069/65.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav"
+   },
+   "72": {
+    "file": "audio/vsco/INS-069/72.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav"
+   },
+   "79": {
+    "file": "audio/vsco/INS-069/79.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav"
+   },
+   "83": {
+    "file": "audio/vsco/INS-069/83.mp3",
+    "original": "Percussion/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav"
+   }
+  }
+ },
+ "INS-071": {
+  "sfz": "TubularBells.sfz",
+  "notes": {
+   "60": {
+    "file": "audio/vsco/INS-071/60.mp3",
+    "original": "Percussion/TB_hit_C4_v4_rr1.wav"
+   },
+   "67": {
+    "file": "audio/vsco/INS-071/67.mp3",
+    "original": "Percussion/TB_hit_G4_v4_rr1.wav"
+   },
+   "72": {
+    "file": "audio/vsco/INS-071/72.mp3",
+    "original": "Percussion/TB_hit_C5_v4_rr1.wav"
+   },
+   "77": {
+    "file": "audio/vsco/INS-071/77.mp3",
+    "original": "Percussion/TB_hit_F5_v3_rr1.wav"
+   }
+  }
+ },
+ "INS-083": {
+  "sfz": "UprightPiano.sfz",
+  "notes": {
+   "33": {
+    "file": "audio/vsco/INS-083/33.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_006.wav"
+   },
+   "37": {
+    "file": "audio/vsco/INS-083/37.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_008.wav"
+   },
+   "41": {
+    "file": "audio/vsco/INS-083/41.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_010.wav"
+   },
+   "45": {
+    "file": "audio/vsco/INS-083/45.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_012.wav"
+   },
+   "49": {
+    "file": "audio/vsco/INS-083/49.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_014.wav"
+   },
+   "53": {
+    "file": "audio/vsco/INS-083/53.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_016.wav"
+   },
+   "57": {
+    "file": "audio/vsco/INS-083/57.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_018.wav"
+   },
+   "61": {
+    "file": "audio/vsco/INS-083/61.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_020.wav"
+   },
+   "65": {
+    "file": "audio/vsco/INS-083/65.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_022.wav"
+   },
+   "69": {
+    "file": "audio/vsco/INS-083/69.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_024.wav"
+   },
+   "73": {
+    "file": "audio/vsco/INS-083/73.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_026.wav"
+   },
+   "77": {
+    "file": "audio/vsco/INS-083/77.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_028.wav"
+   },
+   "81": {
+    "file": "audio/vsco/INS-083/81.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_030.wav"
+   },
+   "85": {
+    "file": "audio/vsco/INS-083/85.mp3",
+    "original": "Keys/Upright Piano/Player_dyn2_rr1_032.wav"
+   }
+  }
+ },
+ "INS-085": {
+  "sfz": "OrganLoud.sfz",
+  "notes": {
+   "36": {
+    "file": "audio/vsco/INS-085/36.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_01.wav"
+   },
+   "42": {
+    "file": "audio/vsco/INS-085/42.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_07.wav"
+   },
+   "48": {
+    "file": "audio/vsco/INS-085/48.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_13.wav"
+   },
+   "54": {
+    "file": "audio/vsco/INS-085/54.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_19.wav"
+   },
+   "60": {
+    "file": "audio/vsco/INS-085/60.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_25.wav"
+   },
+   "66": {
+    "file": "audio/vsco/INS-085/66.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_31.wav"
+   },
+   "72": {
+    "file": "audio/vsco/INS-085/72.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_37.wav"
+   },
+   "78": {
+    "file": "audio/vsco/INS-085/78.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_43.wav"
+   },
+   "84": {
+    "file": "audio/vsco/INS-085/84.mp3",
+    "original": "Keys/Organ/Loud/Rode_Man3Open_49.wav"
+   }
+  }
+ },
+ "perc": {
+  "sfz": "GM-StylePerc.sfz",
+  "hits": {
+   "bd": {
+    "file": "audio/vsco/perc/bd.mp3",
+    "original": "Percussion/BDrumNewhit_v4_rr1_Sum.wav"
+   },
+   "snare": {
+    "file": "audio/vsco/perc/snare.mp3",
+    "original": "Percussion/Snare2-HitSN_v3_rr1_Sum.wav"
+   },
+   "claves": {
+    "file": "audio/vsco/perc/claves.mp3",
+    "original": "Percussion/Claves1_Hit_v2_rr1_Sum.wav"
+   },
+   "conga_open": {
+    "file": "audio/vsco/perc/conga_open.mp3",
+    "original": "Percussion/Conga-HitN_v2_rr1_Sum.wav"
+   },
+   "conga_tap": {
+    "file": "audio/vsco/perc/conga_tap.mp3",
+    "original": "Percussion/Conga-Tap1_v1_rr1_Sum.wav"
+   },
+   "quinto": {
+    "file": "audio/vsco/perc/quinto.mp3",
+    "original": "Percussion/Quinto-HitN_v2_rr1_Sum.wav"
+   },
+   "tumba": {
+    "file": "audio/vsco/perc/tumba.mp3",
+    "original": "Percussion/Tumba-HitN_v2_rr1_Sum.wav"
+   },
+   "tamb": {
+    "file": "audio/vsco/perc/tamb.mp3",
+    "original": "Percussion/Tamb1-Hit_v2_rr1_Sum.wav"
+   }
+  }
+ }
+}

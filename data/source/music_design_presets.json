@@ -1,0 +1,1404 @@
+{
+  "metadata": {
+    "note": "DR-03 PRE-001〜024、関連ID接続済み。ai_verified:false",
+    "ai_verified": false
+  },
+  "presets": [
+    {
+      "id": "PRE-001",
+      "name_ja": "切ないピアノ中心",
+      "name_en": "Bittersweet Piano",
+      "category": "音楽設計プリセット",
+      "plain": "一人で思い出す切なさ",
+      "definition": "バラード72BPM 4/4短調、vi-IV-I-V的循環、ピアノ主旋律+弦対旋律、低音控えめ、A-B-A、近接残響、声なし/囁き",
+      "features": [
+        "バラード72BPM 4/4短調、vi-IV-I-V的循環、ピアノ主旋律+弦対旋律、低音控えめ、A-B-A、近接残響、声なし/囁き"
+      ],
+      "uses": [],
+      "related_elements": [
+        "INS",
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "甘さ調整"
+      ],
+      "prompt_ja": "切ないピアノバラード、弦の対旋律、72BPM",
+      "prompt_en": "bittersweet piano ballad, string countermelody, 72 BPM, minor key",
+      "source_ids": [
+        "DR-03-SRC-13"
+      ],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "E-01",
+        "INS-083",
+        "G-03"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "切ないピアノバラード、弦の対旋律、72BPM"
+      ],
+      "prompt_en_list": [
+        "bittersweet piano ballad, string countermelody, 72 BPM, minor key"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "切ないピアノ中心",
+      "term_ja": "切ないピアノ中心",
+      "prompt_term_en": "Bittersweet Piano",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "INS",
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-002",
+      "name_ja": "切ない弦楽中心",
+      "name_en": "Bittersweet Strings",
+      "category": "音楽設計プリセット",
+      "plain": "映画のように泣ける",
+      "definition": "管弦楽66BPM 3/4短調、チェロ主旋律、ヴァイオリン対旋律、弦パッド、低弦、静→拡大、広残響",
+      "features": [
+        "管弦楽66BPM 3/4短調、チェロ主旋律、ヴァイオリン対旋律、弦パッド、低弦、静→拡大、広残響"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "重さ調整"
+      ],
+      "prompt_ja": "切ない弦楽、チェロ主旋律、66BPM",
+      "prompt_en": "bittersweet strings, cello lead, 66 BPM",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-001",
+        "E-01",
+        "INS-003",
+        "C-07",
+        "G-03"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "切ない弦楽、チェロ主旋律、66BPM"
+      ],
+      "prompt_en_list": [
+        "bittersweet strings, cello lead, 66 BPM"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "切ない弦楽中心",
+      "term_ja": "切ない弦楽中心",
+      "prompt_term_en": "Bittersweet Strings",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-003",
+      "name_ja": "切ない民族楽器中心",
+      "name_en": "Bittersweet Folk Instrument",
+      "category": "音楽設計プリセット",
+      "plain": "土地の記憶のような切なさ",
+      "definition": "フォーク60-80BPM、陰旋法/ドローン、箏・尺八風等具体楽器、間、単旋律+打楽器弱",
+      "features": [
+        "フォーク60-80BPM、陰旋法/ドローン、箏・尺八風等具体楽器、間、単旋律+打楽器弱"
+      ],
+      "uses": [],
+      "related_elements": [
+        "NWT",
+        "INS"
+      ],
+      "methods": [],
+      "cautions": [
+        "文化具体化必須"
+      ],
+      "prompt_ja": "切ない和風、陰旋法、箏と尺八風、間",
+      "prompt_en": "bittersweet Japanese-inspired, in-scale, koto and shakuhachi-like",
+      "source_ids": [
+        "DR-03-SRC-28"
+      ],
+      "evidence_type": [
+        "文化的連想"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "NWT-013",
+        "NWT-028",
+        "E-01",
+        "TEC-028",
+        "INS-045"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "切ない和風、陰旋法、箏と尺八風、間"
+      ],
+      "prompt_en_list": [
+        "bittersweet Japanese-inspired, in-scale, koto and shakuhachi-like"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "切ない民族楽器中心",
+      "term_ja": "切ない民族楽器中心",
+      "prompt_term_en": "Bittersweet Folk Instrument",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "NWT",
+        "INS"
+      ]
+    },
+    {
+      "id": "PRE-004",
+      "name_ja": "明るい冒険オーケストラ",
+      "name_en": "Bright Adventure Orchestra",
+      "category": "音楽設計プリセット",
+      "plain": "出発のワクワク",
+      "definition": "118BPM 4/4長調/Mixolydian、ホルン主題、弦推進、太鼓、主題提示→展開",
+      "features": [
+        "118BPM 4/4長調/Mixolydian、ホルン主題、弦推進、太鼓、主題提示→展開"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "子ども向け固定禁止"
+      ],
+      "prompt_ja": "明るい冒険管弦楽、118BPM、ホルン主題",
+      "prompt_en": "bright adventure orchestra, 118 BPM, horn theme",
+      "source_ids": [],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-062",
+        "INS-072"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "明るい冒険管弦楽、118BPM、ホルン主題"
+      ],
+      "prompt_en_list": [
+        "bright adventure orchestra, 118 BPM, horn theme"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "明るい冒険オーケストラ",
+      "term_ja": "明るい冒険オーケストラ",
+      "prompt_term_en": "Bright Adventure Orchestra",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-005",
+      "name_ja": "穏やかな村フォーク",
+      "name_en": "Peaceful Village Folk",
+      "category": "音楽設計プリセット",
+      "plain": "安心する村",
+      "definition": "92BPM 4/4長調、アコギ+フルート+ピチカート、周期終止、ループ",
+      "features": [
+        "92BPM 4/4長調、アコギ+フルート+ピチカート、周期終止、ループ"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "単調回避"
+      ],
+      "prompt_ja": "穏やかな村、フォーク合奏、92BPM、ループ",
+      "prompt_en": "peaceful village folk, 92 BPM, loopable",
+      "source_ids": [
+        "DR-03-SRC-21"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "TEC-006",
+        "INS-036"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "穏やかな村、フォーク合奏、92BPM、ループ"
+      ],
+      "prompt_en_list": [
+        "peaceful village folk, 92 BPM, loopable"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "穏やかな村フォーク",
+      "term_ja": "穏やかな村フォーク",
+      "prompt_term_en": "Peaceful Village Folk",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-006",
+      "name_ja": "神秘の森アンビエント",
+      "name_en": "Mystical Forest Ambient",
+      "category": "音楽設計プリセット",
+      "plain": "光る森",
+      "definition": "70BPM拍感弱、Lydian、ハープ+フルート+パッド、点描、深残響",
+      "features": [
+        "70BPM拍感弱、Lydian、ハープ+フルート+パッド、点描、深残響"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "眠気調整"
+      ],
+      "prompt_ja": "神秘の森、リディアン、ハープとフルート",
+      "prompt_en": "mystical forest ambient, Lydian, harp and flute",
+      "source_ids": [
+        "DR-03-SRC-26"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-036",
+        "INS-005",
+        "G-03"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "神秘の森、リディアン、ハープとフルート"
+      ],
+      "prompt_en_list": [
+        "mystical forest ambient, Lydian, harp and flute"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "神秘の森アンビエント",
+      "term_ja": "神秘の森アンビエント",
+      "prompt_term_en": "Mystical Forest Ambient",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-007",
+      "name_ja": "神聖合唱",
+      "name_en": "Sacred Choir",
+      "category": "音楽設計プリセット",
+      "plain": "祈りの響き",
+      "definition": "60BPM、合唱ホモフォニー、オルガン/鐘、広残響、静→強",
+      "features": [
+        "60BPM、合唱ホモフォニー、オルガン/鐘、広残響、静→強"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "実在宗教回避"
+      ],
+      "prompt_ja": "神聖な合唱、オルガンと鐘、60BPM",
+      "prompt_en": "sacred choir, organ and bells, 60 BPM",
+      "source_ids": [],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "G-03"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "神聖な合唱、オルガンと鐘、60BPM"
+      ],
+      "prompt_en_list": [
+        "sacred choir, organ and bells, 60 BPM"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "神聖合唱",
+      "term_ja": "神聖合唱",
+      "prompt_term_en": "Sacred Choir",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-008",
+      "name_ja": "神聖だが不穏な合唱",
+      "name_en": "Sacred Uneasy Choir",
+      "category": "音楽設計プリセット",
+      "plain": "聖なる怖さ",
+      "definition": "合唱クラスター、半音、低ドローン、鐘、不規則間",
+      "features": [
+        "合唱クラスター、半音、低ドローン、鐘、不規則間"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "不快度調整"
+      ],
+      "prompt_ja": "神聖だが不穏な合唱、不協和、低ドローン",
+      "prompt_en": "sacred uneasy choir, dissonant clusters, low drone",
+      "source_ids": [
+        "DR-03-SRC-23"
+      ],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "NWT-013",
+        "NWT-028"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "神聖だが不穏な合唱、不協和、低ドローン"
+      ],
+      "prompt_en_list": [
+        "sacred uneasy choir, dissonant clusters, low drone"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "神聖だが不穏な合唱",
+      "term_ja": "神聖だが不穏な合唱",
+      "prompt_term_en": "Sacred Uneasy Choir",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ]
+    },
+    {
+      "id": "PRE-009",
+      "name_ja": "英雄的Dorian行進",
+      "name_en": "Heroic Dorian March",
+      "category": "音楽設計プリセット",
+      "plain": "暗いが前へ進む",
+      "definition": "104BPM 4/4 Dorian i-IV、弦オスティナート、ホルン、太鼓",
+      "features": [
+        "104BPM 4/4 Dorian i-IV、弦オスティナート、ホルン、太鼓"
+      ],
+      "uses": [],
+      "related_elements": [
+        "A",
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "単調回避"
+      ],
+      "prompt_ja": "英雄的ドリアン行進、弦とホルン、104BPM",
+      "prompt_en": "heroic Dorian march, strings and horns, 104 BPM",
+      "source_ids": [
+        "DR-03-SRC-26"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "E-07",
+        "INS-062",
+        "INS-072"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "英雄的ドリアン行進、弦とホルン、104BPM"
+      ],
+      "prompt_en_list": [
+        "heroic Dorian march, strings and horns, 104 BPM"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "英雄的Dorian行進",
+      "term_ja": "英雄的Dorian行進",
+      "prompt_term_en": "Heroic Dorian March",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "A",
+        "ENS"
+      ]
+    },
+    {
+      "id": "PRE-010",
+      "name_ja": "通常戦闘ロック",
+      "name_en": "Battle Rock",
+      "category": "音楽設計プリセット",
+      "plain": "速く戦う",
+      "definition": "160BPM短調、反復低音、歪みギター、ドラム、短ループ+展開",
+      "features": [
+        "160BPM短調、反復低音、歪みギター、ドラム、短ループ+展開"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "疲労"
+      ],
+      "prompt_ja": "戦闘ロック、160BPM、反復低音",
+      "prompt_en": "battle rock, 160 BPM, repetitive bass riff",
+      "source_ids": [
+        "DR-03-SRC-20"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "TEC-020",
+        "E-01"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "戦闘ロック、160BPM、反復低音"
+      ],
+      "prompt_en_list": [
+        "battle rock, 160 BPM, repetitive bass riff"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "通常戦闘ロック",
+      "term_ja": "通常戦闘ロック",
+      "prompt_term_en": "Battle Rock",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-011",
+      "name_ja": "ボス戦合唱管弦楽",
+      "name_en": "Boss Choir Orchestra",
+      "category": "音楽設計プリセット",
+      "plain": "強敵の圧",
+      "definition": "132BPM短調/Phrygian風、合唱、管弦楽、段階激化、主題変形",
+      "features": [
+        "132BPM短調/Phrygian風、合唱、管弦楽、段階激化、主題変形"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "長尺構成"
+      ],
+      "prompt_ja": "ボス戦、合唱管弦楽、132BPM、段階的に激化",
+      "prompt_en": "boss battle choir orchestra, 132 BPM, escalating",
+      "source_ids": [
+        "DR-03-SRC-20"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "ボス戦、合唱管弦楽、132BPM、段階的に激化"
+      ],
+      "prompt_en_list": [
+        "boss battle choir orchestra, 132 BPM, escalating"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "ボス戦合唱管弦楽",
+      "term_ja": "ボス戦合唱管弦楽",
+      "prompt_term_en": "Boss Choir Orchestra",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ]
+    },
+    {
+      "id": "PRE-012",
+      "name_ja": "潜入ミニマル",
+      "name_en": "Stealth Minimal",
+      "category": "音楽設計プリセット",
+      "plain": "息を潜める",
+      "definition": "84BPM、低パルス、ピアノ単音、間、密度一定",
+      "features": [
+        "84BPM、低パルス、ピアノ単音、間、密度一定"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "緊張維持"
+      ],
+      "prompt_ja": "潜入ミニマル、低音パルス、静かな間",
+      "prompt_en": "stealth minimal, low pulse, sparse piano",
+      "source_ids": [
+        "DR-03-SRC-19"
+      ],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-083"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "潜入ミニマル、低音パルス、静かな間"
+      ],
+      "prompt_en_list": [
+        "stealth minimal, low pulse, sparse piano"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "潜入ミニマル",
+      "term_ja": "潜入ミニマル",
+      "prompt_term_en": "Stealth Minimal",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-013",
+      "name_ja": "恐怖ドローン",
+      "name_en": "Horror Drone",
+      "category": "音楽設計プリセット",
+      "plain": "得体の知れない恐怖",
+      "definition": "無拍/低速、低ドローン、不協和、静寂、突然の打撃",
+      "features": [
+        "無拍/低速、低ドローン、不協和、静寂、突然の打撃"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "音量注意"
+      ],
+      "prompt_ja": "恐怖ドローン、低音と不協和、静寂",
+      "prompt_en": "horror drone, low dissonance and silence",
+      "source_ids": [
+        "DR-03-SRC-10"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "NWT-013",
+        "NWT-028"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "恐怖ドローン、低音と不協和、静寂"
+      ],
+      "prompt_en_list": [
+        "horror drone, low dissonance and silence"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "恐怖ドローン",
+      "term_ja": "恐怖ドローン",
+      "prompt_term_en": "Horror Drone",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-014",
+      "name_ja": "コミカル木管",
+      "name_en": "Comic Woodwinds",
+      "category": "音楽設計プリセット",
+      "plain": "おどけた笑い",
+      "definition": "120BPM 2/4、バスーン/クラリネット跳躍、ピチカート、間の裏切り",
+      "features": [
+        "120BPM 2/4、バスーン/クラリネット跳躍、ピチカート、間の裏切り"
+      ],
+      "uses": [],
+      "related_elements": [
+        "INS"
+      ],
+      "methods": [],
+      "cautions": [
+        "嘲笑回避"
+      ],
+      "prompt_ja": "コミカル木管、120BPM、ピチカート",
+      "prompt_en": "comic woodwinds, 120 BPM, pizzicato",
+      "source_ids": [
+        "DR-03-SRC-16"
+      ],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-040",
+        "TEC-006"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "コミカル木管、120BPM、ピチカート"
+      ],
+      "prompt_en_list": [
+        "comic woodwinds, 120 BPM, pizzicato"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "コミカル木管",
+      "term_ja": "コミカル木管",
+      "prompt_term_en": "Comic Woodwinds",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "INS"
+      ]
+    },
+    {
+      "id": "PRE-015",
+      "name_ja": "ロマンチック弦ピアノ",
+      "name_en": "Romantic Strings Piano",
+      "category": "音楽設計プリセット",
+      "plain": "恋のときめき",
+      "definition": "76BPM 4/4長調maj7、弦主旋律、ピアノ対旋律、歌う旋律",
+      "features": [
+        "76BPM 4/4長調maj7、弦主旋律、ピアノ対旋律、歌う旋律"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "甘さ調整"
+      ],
+      "prompt_ja": "ロマンチックな弦とピアノ、76BPM",
+      "prompt_en": "romantic strings and piano, 76 BPM",
+      "source_ids": [],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "E-01",
+        "INS-083"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "ロマンチックな弦とピアノ、76BPM"
+      ],
+      "prompt_en_list": [
+        "romantic strings and piano, 76 BPM"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "ロマンチック弦ピアノ",
+      "term_ja": "ロマンチック弦ピアノ",
+      "prompt_term_en": "Romantic Strings Piano",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-016",
+      "name_ja": "親密R&B",
+      "name_en": "Intimate R&B",
+      "category": "音楽設計プリセット",
+      "plain": "近くで囁く",
+      "definition": "72BPM、近接ボーカル、 Rhodes風ピアノ、低音、弱打楽器",
+      "features": [
+        "72BPM、近接ボーカル、 Rhodes風ピアノ、低音、弱打楽器"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "露骨さ回避"
+      ],
+      "prompt_ja": "親密なR&B、囁きボーカル、72BPM",
+      "prompt_en": "intimate R&B, whisper vocal, 72 BPM",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "E-01",
+        "INS-083",
+        "TEC-028"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "親密なR&B、囁きボーカル、72BPM"
+      ],
+      "prompt_en_list": [
+        "intimate R&B, whisper vocal, 72 BPM"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "親密R&B",
+      "term_ja": "親密R&B",
+      "prompt_term_en": "Intimate R&B",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-017",
+      "name_ja": "疾走EDM/ロック",
+      "name_en": "Exhilarating Drive",
+      "category": "音楽設計プリセット",
+      "plain": "風を切る疾走",
+      "definition": "152BPM、推進ドラム、シンセ/ギター、ビルド→解放",
+      "features": [
+        "152BPM、推進ドラム、シンセ/ギター、ビルド→解放"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "疲労"
+      ],
+      "prompt_ja": "疾走する電子ロック、152BPM",
+      "prompt_en": "exhilarating electronic rock, 152 BPM, driving beat",
+      "source_ids": [
+        "DR-03-SRC-09"
+      ],
+      "evidence_type": [
+        "実証",
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "TEC-020"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "疾走する電子ロック、152BPM"
+      ],
+      "prompt_en_list": [
+        "exhilarating electronic rock, 152 BPM, driving beat"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "疾走EDM/ロック",
+      "term_ja": "疾走EDM/ロック",
+      "prompt_term_en": "Exhilarating Drive",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ]
+    },
+    {
+      "id": "PRE-018",
+      "name_ja": "希望の拡大",
+      "name_en": "Hopeful Expansion",
+      "category": "音楽設計プリセット",
+      "plain": "光が広がる",
+      "definition": "84→感覚的拡大、短調/Dorian→長調的解決、ピアノ→弦→合唱",
+      "features": [
+        "84→感覚的拡大、短調/Dorian→長調的解決、ピアノ→弦→合唱"
+      ],
+      "uses": [],
+      "related_elements": [
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "安易さ回避可"
+      ],
+      "prompt_ja": "希望の拡大、ピアノから合唱へ",
+      "prompt_en": "hopeful expansion, piano to choir",
+      "source_ids": [],
+      "evidence_type": [
+        "慣習"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-083",
+        "C-07"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "希望の拡大、ピアノから合唱へ"
+      ],
+      "prompt_en_list": [
+        "hopeful expansion, piano to choir"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "希望の拡大",
+      "term_ja": "希望の拡大",
+      "prompt_term_en": "Hopeful Expansion",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-019",
+      "name_ja": "冷徹シンセ",
+      "name_en": "Cold Synth",
+      "category": "音楽設計プリセット",
+      "plain": "機械の冷たさ",
+      "definition": "100BPM規則反復、シンセ・シーケンス、金属打楽器、均一音量",
+      "features": [
+        "100BPM規則反復、シンセ・シーケンス、金属打楽器、均一音量"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "人間味選択"
+      ],
+      "prompt_ja": "冷徹なシンセ反復、100BPM",
+      "prompt_en": "cold synth sequence, 100 BPM, precise repetition",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "E-01",
+        "TEC-028"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "冷徹なシンセ反復、100BPM"
+      ],
+      "prompt_en_list": [
+        "cold synth sequence, 100 BPM, precise repetition"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "冷徹シンセ",
+      "term_ja": "冷徹シンセ",
+      "prompt_term_en": "Cold Synth",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-020",
+      "name_ja": "退廃ジャズワルツ",
+      "name_en": "Decadent Jazz Waltz",
+      "category": "音楽設計プリセット",
+      "plain": "美しく崩れる夜",
+      "definition": "90BPM 3/4、ピアノ+サックス、半音階、ジャズ和声",
+      "features": [
+        "90BPM 3/4、ピアノ+サックス、半音階、ジャズ和声"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "レッテル回避"
+      ],
+      "prompt_ja": "退廃的ジャズワルツ、ピアノとサックス",
+      "prompt_en": "decadent jazz waltz, piano and saxophone",
+      "source_ids": [],
+      "evidence_type": [
+        "文化的連想"
+      ],
+      "certainty": "低",
+      "related_ids": [
+        "INS-083",
+        "GEN-050"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "退廃的ジャズワルツ、ピアノとサックス"
+      ],
+      "prompt_en_list": [
+        "decadent jazz waltz, piano and saxophone"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "退廃ジャズワルツ",
+      "term_ja": "退廃ジャズワルツ",
+      "prompt_term_en": "Decadent Jazz Waltz",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-021",
+      "name_ja": "壮大だが孤独なホルン",
+      "name_en": "Epic Lonely Horn",
+      "category": "音楽設計プリセット",
+      "plain": "広い世界に一人",
+      "definition": "72BPM、独奏ホルン、遠い弦/合唱、広残響、間",
+      "features": [
+        "72BPM、独奏ホルン、遠い弦/合唱、広残響、間"
+      ],
+      "uses": [],
+      "related_elements": [
+        "INS",
+        "ENS"
+      ],
+      "methods": [],
+      "cautions": [
+        "密度対比"
+      ],
+      "prompt_ja": "壮大だが孤独、独奏ホルンと遠い合唱",
+      "prompt_en": "epic lonely solo horn, distant choir",
+      "source_ids": [],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-062",
+        "G-03"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "壮大だが孤独、独奏ホルンと遠い合唱"
+      ],
+      "prompt_en_list": [
+        "epic lonely solo horn, distant choir"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "壮大だが孤独なホルン",
+      "term_ja": "壮大だが孤独なホルン",
+      "prompt_term_en": "Epic Lonely Horn",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "INS",
+        "ENS"
+      ],
+      "source_id_complemented": false
+    },
+    {
+      "id": "PRE-022",
+      "name_ja": "郷愁オルゴール",
+      "name_en": "Nostalgic Music Box",
+      "category": "音楽設計プリセット",
+      "plain": "昔の箱を開ける",
+      "definition": "ワルツ72BPM、オルゴール+ピアノ、ヨナ抜き旋律、旧録音風",
+      "features": [
+        "ワルツ72BPM、オルゴール+ピアノ、ヨナ抜き旋律、旧録音風"
+      ],
+      "uses": [],
+      "related_elements": [
+        "INS"
+      ],
+      "methods": [],
+      "cautions": [
+        "個人差"
+      ],
+      "prompt_ja": "郷愁オルゴール、ワルツ、追憶",
+      "prompt_en": "nostalgic music box waltz, wistful",
+      "source_ids": [
+        "DR-03-SRC-12"
+      ],
+      "evidence_type": [
+        "提案"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "INS-083"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "郷愁オルゴール、ワルツ、追憶"
+      ],
+      "prompt_en_list": [
+        "nostalgic music box waltz, wistful"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "郷愁オルゴール",
+      "term_ja": "郷愁オルゴール",
+      "prompt_term_en": "Nostalgic Music Box",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "INS"
+      ]
+    },
+    {
+      "id": "PRE-023",
+      "name_ja": "和風情景",
+      "name_en": "Japanese-inspired Scene",
+      "category": "音楽設計プリセット",
+      "plain": "静かな和の情景",
+      "definition": "陰旋法、箏・尺八風、間、ドローン、太鼓弱、序破急的構成",
+      "features": [
+        "陰旋法、箏・尺八風、間、ドローン、太鼓弱、序破急的構成"
+      ],
+      "uses": [],
+      "related_elements": [
+        "NWT"
+      ],
+      "methods": [],
+      "cautions": [
+        "具体時代/地域指定推奨"
+      ],
+      "prompt_ja": "和風情景、陰旋法、箏と尺八風、間",
+      "prompt_en": "Japanese-inspired scene, in-scale, koto, shakuhachi-like, silence",
+      "source_ids": [
+        "DR-03-SRC-28"
+      ],
+      "evidence_type": [
+        "文化的連想"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "NWT-013",
+        "NWT-028",
+        "INS-045",
+        "INS-072"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "和風情景、陰旋法、箏と尺八風、間"
+      ],
+      "prompt_en_list": [
+        "Japanese-inspired scene, in-scale, koto, shakuhachi-like, silence"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "和風情景",
+      "term_ja": "和風情景",
+      "prompt_term_en": "Japanese-inspired Scene",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "NWT"
+      ]
+    },
+    {
+      "id": "PRE-024",
+      "name_ja": "SFアンビエント",
+      "name_en": "Sci-Fi Ambient",
+      "category": "音楽設計プリセット",
+      "plain": "未来の静けさ",
+      "definition": "無拍/80BPM、シンセ・パッド、低ドローン、点描電子音、広空間",
+      "features": [
+        "無拍/80BPM、シンセ・パッド、低ドローン、点描電子音、広空間"
+      ],
+      "uses": [],
+      "related_elements": [
+        "GEN"
+      ],
+      "methods": [],
+      "cautions": [
+        "未来固定化注意"
+      ],
+      "prompt_ja": "SFアンビエント、シンセパッドと低ドローン",
+      "prompt_en": "sci-fi ambient, synth pads, low drone",
+      "source_ids": [],
+      "evidence_type": [
+        "文化的連想"
+      ],
+      "certainty": "中",
+      "related_ids": [
+        "NWT-013",
+        "NWT-028"
+      ],
+      "ai_verified": false,
+      "aliases": [],
+      "effects": [],
+      "genres": [],
+      "compatible": [],
+      "techniques": [],
+      "roles": [],
+      "prompt_ja_list": [
+        "SFアンビエント、シンセパッドと低ドローン"
+      ],
+      "prompt_en_list": [
+        "sci-fi ambient, synth pads, low drone"
+      ],
+      "item_type": "preset",
+      "source_dr": "DR-03",
+      "display_name_ja": "SFアンビエント",
+      "term_ja": "SFアンビエント",
+      "prompt_term_en": "Sci-Fi Ambient",
+      "plain_source": "existing",
+      "mode_levels": [
+        "beginner",
+        "detailed"
+      ],
+      "category_refs": [
+        "GEN"
+      ],
+      "source_id_complemented": false
+    }
+  ]
+}

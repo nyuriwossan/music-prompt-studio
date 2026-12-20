@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Music Prompt Studio Integrated Knowledge Database",
+  "type": "object",
+  "required": [
+    "metadata",
+    "items"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": [
+        "id",
+        "item_type",
+        "name_ja",
+        "ai_verified",
+        "mode_levels",
+        "related_ids",
+        "source_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "item_type": {
+          "type": "string"
+        },
+        "source_dr": {
+          "type": "string"
+        },
+        "name_ja": {
+          "type": "string"
+        },
+        "name_en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_name_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "term_ja": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prompt_term_en": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subcategory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plain_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "definition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "features": {
+          "type": "array"
+        },
+        "effects": {
+          "type": "array"
+        },
+        "uses": {
+          "type": "array"
+        },
+        "genres": {
+          "type": "array"
+        },
+        "compatible": {
+          "type": "array"
+        },
+        "cautions": {
+          "type": "array"
+        },
+        "methods": {
+          "type": "array"
+        },
+        "prompt_ja_list": {
+          "type": "array"
+        },
+        "prompt_en_list": {
+          "type": "array"
+        },
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "category_refs": {
+          "type": "array"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_type": {
+          "type": "array"
+        },
+        "certainty": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mode_levels": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "beginner",
+              "detailed",
+              "expert"
+            ]
+          }
+        },
+        "ai_verified": {
+          "const": false
+        }
+      }
+    }
+  }
+}
