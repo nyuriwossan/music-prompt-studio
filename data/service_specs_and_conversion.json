@@ -1,0 +1,939 @@
+{
+  "metadata": {
+    "note": "サービス仕様は変更されやすいため独立設定データとして分離。確認日2026-12-20。生成実験未実施、全プロンプト ai_verified:false。",
+    "checked_date": "2026-12-20",
+    "ai_verified": false
+  },
+  "service_specifications": {
+    "metadata": {
+      "title": "DR-04 サービス別仕様",
+      "checked_date": "2026-12-20",
+      "note": "公式/第三者/経験則/推測の区分と出典IDを項目単位で保持。未確認仕様は未確認と明記。ai_verified:false、生成実験未実施。"
+    },
+    "services": [
+      {
+        "service": "Suno（最優先）",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "Suno",
+          "現行モデル/状態": "v6.1/v6.1-wild/v6/v6-wild（有料）、v6-mini（無料）【S02】。v6未満退役【S04】",
+          "入力構成": "Simple 1欄 / Advanced: Styles+Lyrics+Exclude+スライダー【S04,S07】",
+          "歌詞/歌声": "自作歌詞可、構成タグ、Voices（有料）【S02】",
+          "除外指定": "Exclude欄【S07】",
+          "長さ": "1生成最大8分【第三者、公式help由来と主張 S05系】未直接確認",
+          "音源参照": "アップロード Free 8分/有料30分、Cover/Extend/Remix【S02】",
+          "API": "公開REST APIは未確認。公式MCP存在（フッター/ヘルプ分類）【S01】、詳細は第三者【S26】",
+          "無料/商用": "Free 50cr/日・商用不可【S02】"
+        },
+        "spec_items": [
+          {
+            "label": "モデル",
+            "description": "モデル: Free=v6-mini、Pro/Premier/Platinum=v6, v6.1, v6-wild, v6.1-wild【公式 S02 料金ページ比較表】。v6.1は「詳細プロンプト・MIDI・[bracket]制作キューへの追随向上、多言語発音改善、長尺でも品質維持」【公式 S03】。v6.1-wildは多様性重視、v6は正確性重視【公式 S03,S04】。v6未満は退役、旧曲はライブラリに残る【公式 S04】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S02",
+              "S03",
+              "S04"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "プラン",
+            "description": "プラン: Free $0・50cr/日・商用権なし・月次ダウンロードなし・アップロード8分まで。Pro $10/月（年払い$8/月）・2,500cr/月・ダウンロード20/月・商用可・Voices/Custom Models。Premier $30（$24）・10,000cr・60DL・Studio。Platinum $120（$100）・15,000cr+Visual 20,000・120DL【公式 S02】。生成は2曲で10cr【公式 S04】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S02",
+              "S04"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "モード",
+            "description": "モード: Simpleは複雑な指示・複数入力（曲/プレイリスト/音声/画像/動画）を1欄で受け、Cover/Remix/Extend等のワークフローをモデルが判断【公式 S04】。Advanced/CustomはStyles（音の方向）とLyrics（歌われる言葉＋構成タグ）を分離し、Advanced OptionsにExclude・Vocal Gender・Creative Sliders【第三者 S07、公式help言及を引用】。名称Custom/Advancedは画面・時期で混在【第三者 S05】— UI文言は「Advanced（旧Custom）」と併記し断定しない。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S04",
+              "S05",
+              "S07"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "文字数",
+            "description": "文字数: 公式未公表。第三者実測 Styles 1,000 / Exclude 1,000 / Lyrics 5,000字（2026-09実測）【第三者 S05】。設計上限は安全側に Styles≤900字、Exclude≤300字を推奨【設計】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S05"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "インスト",
+            "description": "インスト: Advancedに専用トグルが無いとの第三者実測（2026-11、v6-mini）があり、Lyrics空欄（プレースホルダ \"Leave this empty for an instrumental\"）＋Styles末尾 `instrumental`＋Excludeに `vocals, singing, choir` が推奨【第三者 S08】。一方「Instrumentalトグルあり」とする第三者もあり情報が割れる【index】。→ 出力テンプレートでは「Lyrics空欄 or [Instrumental]のみ＋Stylesにinstrumental＋Excludeに歌声系」を併記し、トグル有無は画面確認を促す【設計】。",
+            "evidence_type": "第三者",
+            "source_ids": [
+              "S08"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "スライダー",
+            "description": "スライダー: Weirdness（Safe–Chaos、50%が通常）、Style Influence（Loose–Strong、Stylesへの近さ）、Audio Influence（音声添付時のみ）【第三者 S07、公式help引用】。VarietyはStylesを書き換えて多様化、0でタグを保持【公式 S04】。Max Modeは追加クレジットで長尺・カバー・一貫性向け【公式 S04】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S04",
+              "S07"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "延長/リミックス/参照",
+            "description": "延長/リミックス/参照: Remix（extend, cover, adjust speed）は全プラン、アップロード可、Voices/Add vocals/Add instrumental/Inspireは有料【公式 S02】。セクション編集・歌詞1行差替・マッシュアップを自然言語で指示可【公式 S04】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S02",
+              "S04"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "API",
+            "description": "API: 公式サイトにMCPリンク、ヘルプに「Suno MCP」分類【公式 S01】。公開REST APIの自己登録は確認できず、パートナーβ+MCPという第三者報告【S26】。→ 本ツールはAPI前提にせずコピペ出力が正解【設計】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S01",
+              "S26"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "言語",
+            "description": "言語: UI多言語、日本語歌詞・指示の利用報告多数【第三者 S09】。公式はv6.1の多言語発音改善を主張【S03】。対応言語リストの公式確認は未了【未確認】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S03",
+              "S09"
+            ],
+            "unverified": true
+          }
+        ],
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08",
+          "S09",
+          "S26"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "Udio",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "Udio",
+          "現行モデル/状態": "v1/v1.5/v1.5 Allegro と第三者報告【S15】、次世代は移行中【S14】",
+          "入力構成": "プロンプト＋歌詞モード（自動/カスタム/インスト）【S12,S13】",
+          "歌詞/歌声": "カスタム歌詞＋guidance tags【S12】",
+          "除外指定": "negative prompt/スタイル低減（旧changelog由来、現行未確認）",
+          "長さ": "32秒 or 2分10秒【S13】、Extend最大10区間【index】",
+          "音源参照": "アップロード、Styles参照、Remix/Inpaint【index】",
+          "API": "公式公開API未確認",
+          "無料/商用": "Free 10cr/日等、ダウンロード・商用不可と報告【S15】"
+        },
+        "spec_items": [
+          {
+            "label": null,
+            "description": "1プロンプトで2曲、長さ32秒/2分10秒、Extendで前後追加・最大10区間【公式 S13＋index】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S13"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "歌詞",
+            "description": "歌詞: Customで自作歌詞、guidance tags（[Verse][Chorus][Intro][Outro][Bridge][Hook][Drop][Instrumental][Choir][Solo]等）。公式自身が「hard-coded commandsではなく、効いたもののリスト」「AIが最終決定」と明記【公式 S12】— この留保は全サービス共通の前提としてUIに転用可。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S12"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "音源",
+            "description": "音源: アップロードからExtend/Inpaint/Remix/Style参照（Style Strength既定80%）【index】。",
+            "evidence_type": "index",
+            "source_ids": [],
+            "unverified": false
+          },
+          {
+            "label": "状態",
+            "description": "状態: Warner/Universalと提携し次世代へ移行中、現行は2025-10-29移行期ToS【公式 S14】。ダウンロード無効・商用不可・出力所有はUdio/ライセンサー、と第三者が規約から報告【S15】。→ 変換先としては残すが「商用・持ち出し不可の可能性」を警告表示【設計】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S14",
+              "S15"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "文字数・negative欄の現行仕様・API",
+            "description": "文字数・negative欄の現行仕様・API: 【未確認】。",
+            "evidence_type": "未確認",
+            "source_ids": [],
+            "unverified": true
+          }
+        ],
+        "source_ids": [
+          "S12",
+          "S13",
+          "S14",
+          "S15"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "Stable Audio",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "Udio",
+          "現行モデル/状態": "v1/v1.5/v1.5 Allegro と第三者報告【S15】、次世代は移行中【S14】",
+          "入力構成": "プロンプト＋歌詞モード（自動/カスタム/インスト）【S12,S13】",
+          "歌詞/歌声": "カスタム歌詞＋guidance tags【S12】",
+          "除外指定": "negative prompt/スタイル低減（旧changelog由来、現行未確認）",
+          "長さ": "32秒 or 2分10秒【S13】、Extend最大10区間【index】",
+          "音源参照": "アップロード、Styles参照、Remix/Inpaint【index】",
+          "API": "公式公開API未確認",
+          "無料/商用": "Free 10cr/日等、ダウンロード・商用不可と報告【S15】"
+        },
+        "spec_items": [
+          {
+            "label": "API（2/2.5）",
+            "description": "API（2/2.5）: prompt必須・最大10,000字、duration 1–190秒（既定190）、seed、steps（2:30–100、2.5:4–8）、cfg_scale 1–25、model選択、44.1kHzステレオ。promptは楽器・ムード・スタイル・ジャンルを明確に【公式 S16】。negative_prompt欄はこのAPIに無い【公式 S16】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S16"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "3系（公開コード）",
+            "description": "3系（公開コード）: medium/small-music/small-sfx＋base変種。negative_promptとcfgはbaseのみ有効。audio-to-audio（init_noise_level）、inpaint/continuation、LoRA【公式 S17】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S17"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "歌詞欄なし。歌声は「VocalType",
+            "description": "歌詞欄なし。歌声は「VocalType: Instrumental」等のタグで制御するという第三者報告【index・未確認】。→ 歌詞要素は警告して省略、歌声指定は記述文へ変換【設計】。",
+            "evidence_type": "第三者",
+            "source_ids": [],
+            "unverified": true
+          },
+          {
+            "label": "プラン",
+            "description": "プラン: Free 50cr/月〜Studio $199、全プラン商用ライセンス・DAWプラグイン、年商$1M超はEnterprise、と公式index【S18】。価格は変動前提で要再確認。",
+            "evidence_type": "公式index",
+            "source_ids": [
+              "S18"
+            ],
+            "unverified": false
+          }
+        ],
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "Google Lyria系",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "Google Lyria",
+          "現行モデル/状態": "Lyria 4（2026-12-15発表）【S19】。Lyria 2=Vertex instrumental、RealTimeは終了報告【第三者・未確認】",
+          "入力構成": "自然言語1欄＋会話的編集、タイムスタンプ付きソングプラン【S19】",
+          "歌詞/歌声": "歌詞生成/指定、歌詞翻訳（日本語含む6言語）【S19】",
+          "除外指定": "専用欄未確認（Lyria2 APIにはnegative_promptと第三者）",
+          "長さ": "45秒–5分、48kHz【S19】",
+          "音源参照": "音声参照、ステム/セクション編集、ジャンル差替【S19】",
+          "API": "Gemini API / AI Studio / Flow Music【S19】",
+          "無料/商用": "GeminiアプリはUltra早期プレビュー【S19】。商用条件未確認"
+        },
+        "spec_items": [
+          {
+            "label": "Lyria 4（2026-12-15）",
+            "description": "Lyria 4（2026-12-15）: 生成前にタイムスタンプ付きソングプラン（セクション/BPM/楽器/スタイル/歌詞）を作成、45秒–5分、48kHz。音声参照（ステム/鼻歌/5–20秒スタイルクリップ）、セクション/ステム編集、ジャンル差替、歌詞翻訳（英・西・仏・伊・葡・日）で声質/旋律/リズム保持。Flow Music/Gemini API/AI Studio/Geminiアプリ（Ultra早期）/YouTube Dream Track。SynthID透かし。制限: 密なミックス内の微小編集、細かいミキシング、複雑な拍子変化、一部言語の発音は改善中【公式 S19】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S19"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "プロンプト枠組み（旧Lyria系公式ガイド）",
+            "description": "プロンプト枠組み（旧Lyria系公式ガイド）: [Genre+Style]+[Mood]+[Instrumentation]+[Tempo+Rhythm]+[Vocal style & language]+[Lyrics]、インストは \"instrumental\" と明記【公式index S20】。Lyria 4専用ガイドの詳細は未読【未確認】。",
+            "evidence_type": "公式index",
+            "source_ids": [
+              "S20"
+            ],
+            "unverified": true
+          },
+          {
+            "label": null,
+            "description": "Lyria 2（Vertex、インスト30秒WAV、negative_prompt）/ Lyria RealTime（重み付きプロンプト、2026-12-15終了）はいずれも第三者報告のみ【未確認】。変換先はLyria 4を主とし、旧系は注記扱い。",
+            "evidence_type": "第三者",
+            "source_ids": [],
+            "unverified": true
+          }
+        ],
+        "source_ids": [
+          "S19",
+          "S20"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "Eleven Music",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "Eleven Music",
+          "現行モデル/状態": "music_v2 / music_v2_5（v1は旧）【S21,S22】",
+          "入力構成": "prompt 1欄 or composition plan（chunks）排他【S21】",
+          "歌詞/歌声": "chunk内textに[Section]+歌詞、(ooh)等の音声、{cue}【S21】",
+          "除外指定": "negative_styles（chunk毎、最大50）【S21】",
+          "長さ": "合計3秒–10分、chunk 3–120秒、最大30【S21】",
+          "音源参照": "保存曲参照/inpainting【S21】",
+          "API": "公式APIあり【S21】",
+          "無料/商用": "Free商用不可、有料商用可と第三者。公式ページ間不一致の報告あり【index】"
+        },
+        "spec_items": [
+          {
+            "label": null,
+            "description": "入力は prompt か composition plan の排他。planは最大30 chunks、各3–120秒、合計3秒–10分。各chunkに text（[Section]+歌詞+{inline cue}、(ooh)等の発声）、positive_styles（最大50）、negative_styles（最大50）、context_adherence。初chunkのstylesが全体の方向を決め、序盤は6–7 styles推奨。**stylesは英語必須、歌詞は任意言語**【公式 S21】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S21"
+            ],
+            "unverified": false
+          },
+          {
+            "label": null,
+            "description": "prompt上限4,100字、force_instrumental等は第三者【S22】。BPM・調性はstylesに \"120 BPM\" \"C major\" の形で入れる公式例あり【S21】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S21",
+              "S22"
+            ],
+            "unverified": false
+          },
+          {
+            "label": null,
+            "description": "実在アーティスト名・既存歌詞入力は拒否される旨【第三者 S22】。→ 変換時に固有名詞を一般化特徴へ置換するルールと整合。",
+            "evidence_type": "第三者",
+            "source_ids": [
+              "S22"
+            ],
+            "unverified": false
+          }
+        ],
+        "source_ids": [
+          "S21",
+          "S22"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "MusicGen",
+        "checked_date": "2026-12-20",
+        "comparison": {
+          "サービス": "MusicGen",
+          "現行モデル/状態": "v1（2023訓練）300M/1.5B/3.3B、melody/stereo変種【S23】",
+          "入力構成": "テキスト記述（+melody条件）",
+          "歌詞/歌声": "現実的ボーカル生成不可【S23】",
+          "除外指定": "なし",
+          "長さ": "研究用。長さは実装依存【未確認】",
+          "音源参照": "melody-guided変種【S23】",
+          "API": "公式ホストAPIなし（自前実行）",
+          "無料/商用": "コードMIT、重みCC-BY-NC 4.0【S23】"
+        },
+        "spec_items": [
+          {
+            "label": null,
+            "description": "Meta FAIR、v1、300M/1.5B/3.3B、text-to-musicとmelody-guided、stereo変種。現実的ボーカル不可、**英語記述で訓練され他言語では性能低下**、文化・ジャンル偏り【公式 S23】。コードMIT/重みCC-BY-NC 4.0【公式 S23】。",
+            "evidence_type": "公式",
+            "source_ids": [
+              "S23"
+            ],
+            "unverified": false
+          },
+          {
+            "label": null,
+            "description": "→ 変換先としては「英語・短い記述文・インスト前提・非商用注意」を明示。歌詞/構成タグ/除外は非対応として警告省略【設計】。",
+            "evidence_type": "設計",
+            "source_ids": [],
+            "unverified": false
+          }
+        ],
+        "source_ids": [
+          "S23"
+        ],
+        "ai_verified": false
+      },
+      {
+        "service": "その他",
+        "checked_date": "2026-12-20",
+        "comparison": null,
+        "spec_items": [
+          {
+            "label": "Mureka V9.5",
+            "description": "Mureka V9.5: lyrics（最大5,000字と報告）＋prompt/styles（1,024字）分離、BGM型・prompt-to-song型、APIあり【第三者 S24】。Suno型テンプレートをほぼ流用可能だがExclude欄なしと報告。",
+            "evidence_type": "第三者",
+            "source_ids": [
+              "S24"
+            ],
+            "unverified": false
+          },
+          {
+            "label": "ACE-Step 1.5",
+            "description": "ACE-Step 1.5: tags＋lyrics、vocal_language、48kHz、10秒–10分、50+言語【index S25】。オープン実行系として汎用タグ出力の受け皿になる。",
+            "evidence_type": "index",
+            "source_ids": [
+              "S25"
+            ],
+            "unverified": false
+          }
+        ],
+        "source_ids": [
+          "S24",
+          "S25"
+        ],
+        "ai_verified": false
+      }
+    ]
+  },
+  "suno_prompt_knowledge": {
+    "metadata": {
+      "title": "DR-04 Sunoプロンプト知識",
+      "checked_date": "2026-12-20",
+      "note": "公式/第三者実証報告/経験則の分離を保持。全項目ai_verified:false。"
+    },
+    "knowledge": [
+      {
+        "id": "SUNO-K-01",
+        "category": "公式",
+        "description": "Simpleは複合指示・マルチモーダル参照を1欄で処理し、ワークフローも推論する【S04】。Advancedは欄分離で制御【S07引用】。",
+        "evidence_type": "公式",
+        "source_ids": [
+          "S04"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-02",
+        "category": "公式",
+        "description": "Variety=0でStylesタグ保持、Max Modeは長尺・一貫性向け追加課金【S04】。v6.1は[bracket]キュー・詳細プロンプト追随向上【S03】。",
+        "evidence_type": "公式",
+        "source_ids": [
+          "S03",
+          "S04"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-03",
+        "category": "公式",
+        "description": "セクション単位の自然言語編集（例: サビをゴスペルクワイアに）が可能【S04】。",
+        "evidence_type": "公式",
+        "source_ids": [
+          "S04"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-04",
+        "category": "第三者実証報告",
+        "description": "Stylesの役割=ジャンル/ムード/楽器/テンポ感/声/制作感。物語・否定・ミキシング用語の詰め込みは失敗しやすい【index】。",
+        "evidence_type": "第三者実証報告",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-05",
+        "category": "第三者実証報告",
+        "description": "Excludeは専用欄へ。Styles内 `no X` は補助で、語自体が要素を引き込む場合がある【S06,S07】。除外は2–6個程度が実用的という報告が複数【S06】。",
+        "evidence_type": "第三者実証報告",
+        "source_ids": [
+          "S06",
+          "S07"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-06",
+        "category": "第三者実証報告",
+        "description": "構成タグはLyrics欄に [Intro][Verse][Pre-Chorus][Chorus][Bridge][Break][Drop][Outro] 等。インストはLyrics空欄/タグのみ【S08】。",
+        "evidence_type": "第三者実証報告",
+        "source_ids": [
+          "S08"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-07",
+        "category": "第三者実証報告",
+        "description": "文字数実測と実用域: Styles上限1,000字だが200–450字程度が締まるという報告【index】。日本語ガイドは100–200字から始め1要素ずつ足す、順序はジャンル→ムード→ボーカル→主役楽器→テンポ→質感【S09】。",
+        "evidence_type": "第三者実証報告",
+        "source_ids": [
+          "S09"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-08",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "楽器は名前だけでなく役割付き（例: `felt piano carrying the main melody, legato strings as counter-melody, brushed drums keeping a soft pulse, upright bass on root notes`）が主旋律/対旋律/伴奏の分離に効くという主張。公式裏付けなし。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-09",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "BPM数値は方向付け程度で、テンポ感の言葉併記が安定。旧モデルではBPMタグ無効という解析報告、v6では報告が割れる【S11】。拍子は専用設定なし、`3/4 waltz time, strong downbeat, two light beats` のように数値+アクセント記述、または拍子を内包するジャンル名（waltz, jig）で誘導【index】。調性・旋法・コード進行（例 `in D Dorian, i–VII–VI–VII loop`）はヒントとして書けるが再現保証なし【S11系】。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [
+          "S11"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-10",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "展開はStylesの全体記述＋Lyrics側セクションキュー（[Build], [Drop], [Instrumental Break], 楽器追加/削減の短い指示）で二重に示す。長文の物語的指示は薄まる。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-11",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "ボーカル: Vocal Gender設定＋Stylesで声質/唱法（breathy, belted, conversational, stacked harmonies等）。歌詞なし歌声は `wordless female vocalise, ooh-aah harmonies, no lyrics`、架空言語は `singing in an invented language, phonetic syllables only`、多重コーラスは `layered choir harmonies answering the lead` 等。いずれも未実証。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-12",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "音響/ミキシング語（wide stereo, close-mic'd vocal, plate reverb, warm analog saturation）は制作感の方向付けにはなるが、具体的なミックス値の制御ではない。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-13",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "矛盾指示（例: `sparse solo piano` + `full orchestra, heavy drums`、ExcludeとStylesの同一要素）は、どちらが勝つか公式仕様なし。第三者は「肯定側の強いタグが残りやすい/除外は硬い禁止ではない」と報告【S06】。→ 本ツール側で矛盾検出してユーザーに選ばせるのが正解【設計】。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [
+          "S06"
+        ],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      },
+      {
+        "id": "SUNO-K-14",
+        "category": "経験則・未実証 ai_verified:false",
+        "description": "記述順序・具体性: 先頭のジャンル/主役が支配的という主張が複数。ただし統制実験の公開データは確認できず【未確認】。",
+        "evidence_type": "経験則・未実証 ai_verified:false",
+        "source_ids": [],
+        "checked_date": "2026-12-20",
+        "ai_verified": false
+      }
+    ],
+    "japanese_english_notes": [
+      "確認事実: Sunoは日本語UI・日本語歌詞・日本語指示で利用可能【第三者 S09】。v6.1公式は多言語発音改善を主張【S03】。Elevenはstyles英語必須・歌詞任意言語【公式 S21】。MusicGenは英語訓練で他言語性能低下を公式明記【S23】。Lyria 4は日本語含む歌詞翻訳対応【S19】。",
+      "未検証仮説: 「SunoのStylesは英語の方が指示追随が良い」「日本語の否定・限定（〜のみ、〜なし）が無視されやすい」「構成は日本語・演奏は英語のハイブリッドが安定」は、旧モデル期の個人実験・経験則【S10】であり、v6.1での統制比較は未確認。英語優位を前提にしない。",
+      "実務的含意【設計】: ①歌詞は原語のまま保持（翻訳しない）。②Stylesは「英語タグ核＋日本語ニュアンス補足」を選択可能にし、どちらが優れるかは実験結果で決める。③専門用語（楽器・奏法・ジャンル）は英語表記が短く曖昧さが少ないため、文字数制限下では英語化に圧縮メリットがある（品質差とは別問題）。④日本語は同情報量で文字数が少なく済む場合と、漢字の読み誤り対策（読みをかなで固定）が必要な場合がある【第三者 S09】。⑤日英混在時は言語の切替位置を要素境界に揃え、1要素内で混ぜない。"
+    ]
+  },
+  "prompt_conversion_rules": {
+    "metadata": {
+      "title": "DR-04 プロンプト変換ルール",
+      "checked_date": "2026-12-20",
+      "evidence_type": "設計",
+      "ai_verified": false,
+      "note": "設計提案であり事実ではない。プロンプト有効性は未実証。"
+    },
+    "common_design_schema": "purpose, emotion[]（主+副、強度）, genre[]（主+副+年代/地域）, tempo{bpm?, feel}, meter, key{tonic, mode}, harmony{progression?, character}, melody{character, range?}, instruments[{name, role: lead/counter/accomp/bass/rhythm/pad, technique, prominence}], structure[{section, bars?, energy, add/remove}], vocal{mode: none/lyrics/wordless/choir/rap/spoken, voice, language, lyrics?}, production{space, texture, era, mix}, exclusions[], duration?, loop?",
+    "priorities": [
+      {
+        "level": "P0",
+        "name": "必須核",
+        "description": "歌声有無、ジャンル主、感情主、主役楽器（役割付き）、テンポ感。— これが欠けると別曲になる。",
+        "ai_verified": false
+      },
+      {
+        "level": "P1",
+        "name": "具体化",
+        "description": "BPM数値、声質、伴奏楽器2–3、構成の山場、除外の最重要1–3。",
+        "ai_verified": false
+      },
+      {
+        "level": "P2",
+        "name": "精密化",
+        "description": "拍子、調性/旋法、コード進行、対旋律、奏法詳細、セクション別増減。",
+        "ai_verified": false
+      },
+      {
+        "level": "P3",
+        "name": "装飾",
+        "description": "音響比喩、年代感の細部、用途の情景描写。— 最初に削る。",
+        "ai_verified": false
+      }
+    ],
+    "service_mapping": [
+      {
+        "要素": "ジャンル/感情",
+        "汎用英語": "先頭タグ",
+        "汎用日本語": "先頭",
+        "Suno": "Styles先頭",
+        "Udio": "prompt先頭",
+        "Stable": "prompt先頭",
+        "Lyria4": "冒頭文",
+        "Eleven": "positive_styles/冒頭",
+        "MusicGen": "冒頭記述"
+      },
+      {
+        "要素": "BPM/拍子/調性",
+        "汎用英語": "数値+感覚語",
+        "汎用日本語": "数値+感覚語",
+        "Suno": "Styles中盤、感覚語併記",
+        "Udio": "prompt内",
+        "Stable": "prompt内",
+        "Lyria4": "プラン指示文",
+        "Eleven": "stylesに\"120 BPM\",\"D minor\"【S21】",
+        "MusicGen": "感覚語中心、数値は参考"
+      },
+      {
+        "要素": "楽器と役割",
+        "汎用英語": "role付き列挙",
+        "汎用日本語": "役割付き列挙",
+        "Suno": "Styles、主役を明示",
+        "Udio": "prompt",
+        "Stable": "prompt（メタデータ風）",
+        "Lyria4": "セクション別",
+        "Eleven": "chunk別styles",
+        "MusicGen": "主役1–2のみ"
+      },
+      {
+        "要素": "構成",
+        "汎用英語": "セクション列",
+        "汎用日本語": "セクション列",
+        "Suno": "Lyricsタグ＋キュー",
+        "Udio": "guidance tags",
+        "Stable": "展開文（タグ不可）",
+        "Lyria4": "タイムスタンプ/矢印",
+        "Eleven": "chunks",
+        "MusicGen": "省略警告"
+      },
+      {
+        "要素": "歌詞",
+        "汎用英語": "別欄想定で分離提示",
+        "汎用日本語": "同左",
+        "Suno": "Lyrics欄",
+        "Udio": "Custom歌詞",
+        "Stable": "非対応→省略警告",
+        "Lyria4": "Lyrics:見出し",
+        "Eleven": "chunk text",
+        "MusicGen": "非対応→省略警告"
+      },
+      {
+        "要素": "歌声なし",
+        "汎用英語": "instrumental明記",
+        "汎用日本語": "インスト明記",
+        "Suno": "Lyrics空+[Instrumental]+Exclude歌声系",
+        "Udio": "Instrumentalモード",
+        "Stable": "instrumental明記",
+        "Lyria4": "instrumental, no vocals",
+        "Eleven": "force/negative vocals",
+        "MusicGen": "既定（ボーカル不可）"
+      },
+      {
+        "要素": "除外",
+        "汎用英語": "末尾に分離提示",
+        "汎用日本語": "同左",
+        "Suno": "Exclude欄（肯定側と重複禁止）",
+        "Udio": "negative欄（現行未確認→肯定代替も併記）",
+        "Stable": "2.5は肯定代替、3baseはnegative",
+        "Lyria4": "否定文（未確認）",
+        "Eleven": "negative_styles",
+        "MusicGen": "肯定代替のみ"
+      },
+      {
+        "要素": "ループ",
+        "汎用英語": "seamless loop, same key/tempo",
+        "汎用日本語": "同左",
+        "Suno": "Stylesにloopable+構成反復、保証なし警告",
+        "Udio": "Extend前提注記",
+        "Stable": "duration一致+loop記述",
+        "Lyria4": "30秒クリップ系/反復指示",
+        "Eleven": "chunk反復",
+        "MusicGen": "短尺反復記述"
+      }
+    ],
+    "unsupported_handling": [
+      "非対応要素の処理: `warn`（表示して省略: Stable/MusicGenの歌詞）、`substitute`（肯定代替: 除外→「アコースティック楽器のみ」等）、`downgrade`（精密値→感覚語: BPM→テンポ感、コード進行→和声の性格「浮遊感のあるモーダルな進行」）。各出力に変換ログ（採用/省略/代替と理由）を付ける。"
+    ],
+    "shortening_rules": [
+      "短縮ルール: P3→P2→P1の順に削除。重複除去は同義語辞書（warm/温かい等の感情語の重なり、楽器の上位概念と下位概念の重複）で正規化。1要素1表現を原則とし、強調のための重複は最大1回まで。数値は1回だけ書く。"
+    ]
+  },
+  "prompt_output_templates": {
+    "metadata": {
+      "title": "DR-04 出力テンプレート",
+      "checked_date": "2026-12-20",
+      "evidence_type": "設計",
+      "ai_verified": false
+    },
+    "templates": [
+      {
+        "id": "TPL-01",
+        "name": "汎用英語",
+        "format": "text",
+        "template": "{Genre}, {mood}, {tempo feel} ({BPM} BPM), in {key/mode}. {Lead instrument + role}, {accomp}, {bass/rhythm}. {Vocal description or \"instrumental, no vocals\"}. Structure: {sections with energy arc}. {Production}. Avoid: {exclusions}.",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "TPL-02",
+        "name": "汎用日本語",
+        "format": "text",
+        "template": "{ジャンル}、{感情}、{テンポ感}（{BPM} BPM）、{調性}。主旋律は{楽器}、伴奏は{楽器}。{歌声指定/インストゥルメンタル、歌声なし}。構成は{セクションと山場}。{音響表現}。除外: {除外要素}。",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "TPL-03",
+        "name": "Suno Advanced",
+        "format": "text",
+        "template": "Styles: {genre}, {mood}, {vocal}, {lead instrument + role}, {accomp}, {tempo feel}, {BPM} BPM, {production}\nLyrics: [Intro]\\n[Verse]\\n{歌詞}\\n[Chorus]\\n{歌詞}\\n[Bridge]\\n[Outro]   ※インスト時は空欄 or [Instrumental]のみ\nExclude: {除外1}, {除外2}, {除外3}\nSettings: Vocal Gender={M/F/未指定}, Weirdness={%}, Style Influence={%}, Variety=0（タグ保持時）, Max Mode={長尺時のみ}",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "TPL-04",
+        "name": "Eleven composition plan",
+        "format": "description",
+        "template": "Eleven composition plan: chunk毎に text/positive_styles（英語）/negative_styles/duration_ms を生成し、初chunkにP0+P1を集中【S21準拠】。",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "TPL-05",
+        "name": "Stable Audio / MusicGen",
+        "format": "description",
+        "template": "Stable/MusicGen: 単一記述文。歌詞・構成タグを入れず、展開は「starts sparse, builds to..., ends with...」の文で表現。",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      }
+    ]
+  },
+  "prompt_conflict_rules": {
+    "metadata": {
+      "title": "DR-04 矛盾ルール",
+      "checked_date": "2026-12-20",
+      "evidence_type": "設計",
+      "ai_verified": false
+    },
+    "rules": [
+      {
+        "id": "C1",
+        "name": "歌声矛盾",
+        "description": "vocal=none なのに歌詞あり/choir指定 → エラー、どちらか選択。",
+        "severity": "error",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C2",
+        "name": "除外衝突",
+        "description": "同一要素が肯定と除外の両方 → エラー。",
+        "severity": "error",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C3",
+        "name": "編成矛盾",
+        "description": "solo/sparse と full orchestra/heavy の併記 → 警告、セクション分離を提案。",
+        "severity": "warning",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C4",
+        "name": "テンポ矛盾",
+        "description": "BPM数値と感覚語の不一致（例 60BPM+frantic）→ 警告、感覚語を数値に合わせる。",
+        "severity": "warning",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C5",
+        "name": "感情矛盾",
+        "description": "主感情と真逆の副感情が同強度 → 警告、主/副の強度差またはセクション分離を提案。",
+        "severity": "warning",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C6",
+        "name": "調性矛盾",
+        "description": "key指定とコード進行の調が不一致 → 警告。",
+        "severity": "warning",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C7",
+        "name": "長さ矛盾",
+        "description": "歌詞量に対してdurationが極端に短い/長い → 警告（目安提示のみ、保証しない）。",
+        "severity": "warning",
+        "evidence_type": "設計",
+        "source_ids": [],
+        "ai_verified": false
+      },
+      {
+        "id": "C8",
+        "name": "固有名詞",
+        "description": "実在アーティスト/既存曲名 → 一般化特徴（ジャンル/年代/編成/唱法）への置換を提案。Eleven等で拒否されるため【S22】。",
+        "severity": null,
+        "evidence_type": "設計",
+        "source_ids": [
+          "S22"
+        ],
+        "ai_verified": false
+      }
+    ]
+  },
+  "prompt_test_cases": {
+    "metadata": {
+      "title": "DR-04 テストケース（変換エンジン単体、生成を伴わない）",
+      "checked_date": "2026-12-20",
+      "evidence_type": "設計",
+      "ai_verified": false
+    },
+    "test_cases": [
+      {
+        "id": "TC-01",
+        "name": "インストBGM",
+        "description": "purpose=動画BGM, vocal=none, 除外=歌声 → SunoでLyrics空+Exclude歌声系、Stableで歌詞警告なし、MusicGenで英語記述になること。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-02",
+        "name": "日本語歌詞+英語Styles",
+        "description": "歌詞が無変換で保持され、Stylesのみ英語化されること。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-03",
+        "name": "文字数超過",
+        "description": "P3から削られP0が残り、変換ログに削除理由が出ること。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-04",
+        "name": "矛盾入力",
+        "description": "C1/C2がエラー、C4が警告になること。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-05",
+        "name": "非対応要素",
+        "description": "コード進行をStableへ → downgrade（和声の性格表現）+ログ。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-06",
+        "name": "ループ指定",
+        "description": "全出力にloop表現+「継ぎ目保証なし」注記が付くこと。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-07",
+        "name": "固有名詞入力",
+        "description": "置換提案が出て、そのまま出力されないこと。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      },
+      {
+        "id": "TC-08",
+        "name": "拍子3/4",
+        "description": "Sunoで数値+アクセント記述、Lyriaで複雑拍子の制限注記【S19】が付くこと。",
+        "evidence_type": "設計",
+        "generation_required": false,
+        "ai_verified": false
+      }
+    ]
+  },
+  "common_design_connection": {
+    "description": "共通楽曲設計データ（用途/感情/ジャンル/テンポ/拍子/調性・旋法/和声/旋律/楽器と役割/技法/構成/歌声・歌詞/音響/除外）を各サービス出力へ変換。統合DB項目IDを設計データの各要素から参照する。",
+    "element_to_db_types": {
+      "感情・印象": "emotion",
+      "ジャンル": "genre",
+      "楽器と役割": "instrument/ensemble",
+      "演奏技法": "technique",
+      "調性・旋法・和声・旋律・構成": "theory/non_western_theory",
+      "用途・場面": "scene",
+      "世界観": "world",
+      "キャラクター": "character",
+      "プリセット": "preset"
+    }
+  }
+}
