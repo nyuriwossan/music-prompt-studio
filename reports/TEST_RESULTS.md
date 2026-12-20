@@ -123,3 +123,19 @@ reports/screens/ にスマホ幅・PC幅の各画面と、スマホ幅の AIア�
 ## 生成結果について
 
 Suno 等の生成品質・指示追随性、外部AI（ChatGPT 等）の回答品質は本テストの対象外です（Phase 3 で扱う）。
+
+## 公開後の動作確認（2026-12-20、本番URL）
+
+確認先：https://nyuriwossan.github.io/music-prompt-studio/（Chrome系のクラウドブラウザ、スマートフォン幅）
+
+| 項目 | 結果 |
+|---|---|
+| GitHub Actions「Build and deploy to gh-pages」（ビルド・データ検証・単体テスト） | 成功 |
+| GitHub Pages のビルドとデプロイ | 成功 |
+| トップ画面の表示（アイコン・アプリ名・キャッチコピー・v1.0.0） | OK |
+| サンプルBの読み込みと楽器構成エディターの表示 | OK |
+| 直接出力（Suno向け各欄・文字数・注意事項） | OK |
+| AIアレンジ相談（取得状況・指示書プレビュー 5,055字） | OK |
+| manifest.webmanifest・apple-touch-icon.png（180×180）・知識データ・試聴音源MP3 の配信 | OK |
+
+iPhone Safari の実機、ホーム画面追加後の起動、音の実際の鳴り方は確認していません（docs/LIMITATIONS.md）。
