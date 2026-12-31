@@ -74,9 +74,20 @@ reports/            データ検証・テスト結果・画面キャプチャ
 - 感情と音楽技法の対応は傾向・慣習的連想であり、断定しません。
 - サービス仕様は統合データ DR-04（確認日 2026-12-20）に依拠しています。
 
-## ライセンス
+## 第三者ライセンス
 
 - 試聴音源：VSCO 2 CE（CC0 1.0）。ライブラリ：React・Tone.js（MIT）。詳細は `public/LICENSES/THIRD_PARTY_LICENSES.md`。
-- アプリ本体のソースコード・知識データ・アイコンのライセンスは未設定です（著作権は開発者に帰属）。
 
 資料：`docs/USER_GUIDE.md`（使い方）、`docs/TECHNICAL_DESIGN.md`（技術設計）、`docs/REQUIREMENTS_MATRIX.md`（要件対応表）、`docs/LIMITATIONS.md`（未実装・制限）、`docs/PHASE3_CHECKLIST.md`（実機確認項目）、`docs/PROJECT_SCHEMA.json`・`docs/PROJECT_DATA_DICTIONARY.md`（共通楽曲設計データ）、`public/LICENSES/THIRD_PARTY_LICENSES.md`（ライセンス）、`reports/TEST_RESULTS.md`、`reports/data-validation.md`、`CHANGELOG.md`。
+
+## 利用条件
+
+- 個人・商用を問わず無料で利用できます。
+- 通常の操作で得たプロンプト・文章等の出力物は、自由に編集・加工・公開・配布・再配布・販売・商用利用できます。出力物をもとに制作した作品も公開・販売できます。
+- 利用報告・許可申請・クレジット表記は不要です。
+- ツールの紹介・公式URLの共有は自由です。
+- ツール本体の無断改変・転載・再配布・販売・有料提供、ソースコードの無断転用、内蔵辞書やデータベースの一括抽出・無断転載・転用、内蔵画像・デザイン素材等の無断転用は禁止します。
+
+既存の許諾や第三者の権利・ライセンスについては、それぞれの条件に従ってください。詳細は [LICENSE](./LICENSE) を参照してください。
+
+試聴音源と第三者ライブラリには個別のライセンスが適用されます。 詳細は [第三者ライセンス](./public/LICENSES/THIRD_PARTY_LICENSES.md) を参照してください。

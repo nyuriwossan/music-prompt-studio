@@ -105,6 +105,7 @@ export function HelpScreen() {
         <p>アカウント登録は不要です。制作データは端末のブラウザ内（localStorage）にのみ保存され、外部に送信しません。外部のAI APIも使用しません。</p>
       </Section>
       <Section title="ライセンス・クレジット" id="license">
+        <p data-tool-terms="1.0">個人・商用利用OK／出力物の配布・販売OK／クレジット不要<br />ツール本体の無断改変・再配布・販売・転用は禁止。試聴音源と第三者ライブラリには個別のライセンスが適用されます。<br /><a href="./terms.html">詳しい利用条件</a></p>
         <ul className="plain-list">
           <li>
             試聴音源：{audio.source.name}（{audio.source.license}）— {audio.source.credit}{' '}
